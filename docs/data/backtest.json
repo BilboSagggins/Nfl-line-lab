@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-24T23:26:56.348719+00:00",
+ "generated": "2026-12-02T12:22:56.535759+00:00",
  "seasons": [
   {
    "season": 2016,
@@ -9,10 +9,10 @@
    "total_mae": 10.25,
    "market_total_mae": 9.79,
    "spread_med_high": {
-    "w": 36,
-    "l": 33,
-    "pct": 0.522,
-    "units": -0.3
+    "w": 35,
+    "l": 34,
+    "pct": 0.507,
+    "units": -2.2
    },
    "total_med_high": {
     "w": 22,
@@ -184,15 +184,15 @@
   {
    "season": 2025,
    "games": 285,
-   "margin_mae": 10.12,
+   "margin_mae": 10.11,
    "market_mae": 9.67,
    "total_mae": 10.53,
    "market_total_mae": 10.42,
    "spread_med_high": {
-    "w": 27,
+    "w": 28,
     "l": 34,
-    "pct": 0.443,
-    "units": -9.5
+    "pct": 0.452,
+    "units": -8.5
    },
    "total_med_high": {
     "w": 40,
@@ -203,46 +203,46 @@
   },
   {
    "season": 2026,
-   "games": 163,
-   "margin_mae": 9.82,
-   "market_mae": 9.42,
-   "total_mae": 10.97,
-   "market_total_mae": 10.42,
+   "games": 179,
+   "margin_mae": 9.7,
+   "market_mae": 9.31,
+   "total_mae": 11.08,
+   "market_total_mae": 10.46,
    "spread_med_high": {
-    "w": 16,
-    "l": 22,
-    "pct": 0.421,
-    "units": -7.5
+    "w": 18,
+    "l": 25,
+    "pct": 0.419,
+    "units": -8.6
    },
    "total_med_high": {
-    "w": 12,
-    "l": 20,
-    "pct": 0.375,
-    "units": -9.1
+    "w": 13,
+    "l": 25,
+    "pct": 0.342,
+    "units": -13.2
    }
   }
  ],
  "tiers": {
   "Low": {
    "spread": {
-    "w": 382,
+    "w": 387,
     "l": 437,
-    "pct": 0.466,
-    "units": -89.7
+    "pct": 0.47,
+    "units": -85.2
    },
    "total": {
-    "w": 372,
-    "l": 373,
+    "w": 374,
+    "l": 375,
     "pct": 0.499,
-    "units": -34.8
+    "units": -35.0
    }
   },
   "Medium": {
    "spread": {
-    "w": 238,
-    "l": 247,
+    "w": 240,
+    "l": 249,
     "pct": 0.491,
-    "units": -30.6
+    "units": -30.8
    },
    "total": {
     "w": 187,
@@ -254,21 +254,21 @@
   "High": {
    "spread": {
     "w": 166,
-    "l": 176,
-    "pct": 0.485,
-    "units": -25.1
+    "l": 178,
+    "pct": 0.483,
+    "units": -27.1
    },
    "total": {
-    "w": 80,
-    "l": 72,
-    "pct": 0.526,
-    "units": 0.7
+    "w": 81,
+    "l": 77,
+    "pct": 0.513,
+    "units": -3.4
    }
   }
  },
  "overall": {
-  "games": 2924,
-  "margin_mae": 10.14,
-  "market_mae": 9.76
+  "games": 2940,
+  "margin_mae": 10.13,
+  "market_mae": 9.75
  }
 }

@@ -11676,7 +11676,10 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "W",
+   "close_line": 36.5,
+   "clv": 1.0,
+   "units": 0.909
   },
   {
    "id": "2026_12_SEA_SF:model:total",
@@ -11693,7 +11696,10 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "L",
+   "close_line": 40.5,
+   "clv": -3.0,
+   "units": -1.0
   },
   {
    "id": "2026_12_LV_CLE:model:total",
@@ -11710,7 +11716,10 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "L",
+   "close_line": 37.5,
+   "clv": -2.5,
+   "units": -1.0
   },
   {
    "id": "2026_12_LV_CLE:prop:jack bech:receptions",
@@ -11729,7 +11738,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 1.0,
+   "units": -1.0
   },
   {
    "id": "2026_12_NYG_IND:prop:anthony richardson:rush_yds",
@@ -11748,7 +11759,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 53.0,
+   "units": -1.0
   },
   {
    "id": "2026_12_KC_BUF:prop:josh allen:rush_yds",
@@ -11807,7 +11820,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 3.0,
+   "units": -1.0
   },
   {
    "id": "2026_12_KC_BUF:prop:patrick mahomes:rush_yds",
@@ -11868,7 +11883,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 1.0,
+   "units": -1.0
   },
   {
    "id": "2026_12_PHI_DAL:prop:zach ertz:receptions",
@@ -11950,7 +11967,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 4.0,
+   "units": -1.0
   },
   {
    "id": "2026_12_ATL_MIN:prop:khalil herbert:rush_yds",
@@ -12009,7 +12028,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 188.0,
+   "units": -1.0
   },
   {
    "id": "2026_12_PHI_DAL:prop:saquon barkley:rec_yds",
@@ -12049,7 +12070,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 198.0,
+   "units": -1.0
   },
   {
    "id": "2026_12_NYJ_MIA:prop:kyle mccord:rush_yds",
@@ -12068,7 +12091,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 11.0,
+   "units": -1.0
   },
   {
    "id": "2026_12_NE_LAC:prop:tommy devito:rush_yds",
@@ -12087,7 +12112,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "W",
+   "actual": 12.0,
+   "units": 0.82
   },
   {
    "id": "2026_12_PHI_DAL:prop:saquon barkley:receptions",
@@ -12127,7 +12154,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "W",
+   "actual": 0.0,
+   "units": 0.901
   },
   {
    "id": "2026_12_KC_BUF:prop:emmett johnson:receptions",
@@ -12167,7 +12196,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 346.0,
+   "units": -1.0
   },
   {
    "id": "2026_12_LV_CLE:prop:quinshon judkins:receptions",
@@ -12186,7 +12217,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "W",
+   "actual": 2.0,
+   "units": 1.3
   },
   {
    "id": "2026_12_ATL_MIN:prop:kirk cousins:pass_tds",
@@ -12205,7 +12238,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "W",
+   "actual": 1.0,
+   "units": 1.18
   },
   {
    "id": "2026_12_BAL_HOU:prop:dalton schultz:receptions",
@@ -12224,7 +12259,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 3.0,
+   "units": -1.0
   },
   {
    "id": "2026_12_PHI_DAL:prop:joe milton:pass_yds",
@@ -12264,7 +12301,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 4.0,
+   "units": -1.0
   },
   {
    "id": "2026_12_DEN_PIT:prop:mason rudolph:rush_yds",
@@ -12304,7 +12343,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 109.0,
+   "units": -1.0
   },
   {
    "id": "2026_12_KC_BUF:prop:emmett johnson:rush_yds",
@@ -12344,7 +12385,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "W",
+   "actual": 1.0,
+   "units": 0.769
   },
   {
    "id": "2026_12_NYJ_MIA:prop:geno smith:rush_yds",
@@ -12363,7 +12406,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "W",
+   "actual": -2.0,
+   "units": 0.893
   },
   {
    "id": "2026_12_NO_CIN:prop:joe burrow:rush_yds",
@@ -12382,7 +12427,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 35.0,
+   "units": -1.0
   },
   {
    "id": "2026_12_SEA_SF:prop:deebo samuel:rush_yds",
@@ -12401,7 +12448,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "W",
+   "actual": 22.0,
+   "units": 0.952
   },
   {
    "id": "2026_12_KC_BUF:prop:ty johnson:rush_yds",
@@ -12441,7 +12490,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "W",
+   "actual": 26.0,
+   "units": 0.877
   },
   {
    "id": "2026_12_WAS_ARI:prop:simi fehoko:rec_yds",
@@ -12460,7 +12511,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 49.0,
+   "units": -1.0
   },
   {
    "id": "2026_12_KC_BUF:prop:jaydn ott:rush_yds",
@@ -12500,7 +12553,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "W",
+   "actual": 17.0,
+   "units": 0.926
   },
   {
    "id": "2026_12_PHI_DAL:prop:dallas goedert:receptions",
@@ -12561,7 +12616,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 13.0,
+   "units": -1.0
   },
   {
    "id": "2026_12_NYG_IND:prop:laquon treadwell:rec_yds",
@@ -12580,7 +12637,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "W",
+   "actual": 12.0,
+   "units": 0.926
   },
   {
    "id": "2026_12_NE_LAC:prop:mack hollins:receptions",
@@ -12599,7 +12658,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "W",
+   "actual": 3.0,
+   "units": 0.943
   },
   {
    "id": "2026_12_LV_CLE:prop:jerry jeudy:rec_yds",
@@ -12618,7 +12679,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "W",
+   "actual": 70.0,
+   "units": 0.917
   },
   {
    "id": "2026_12_SEA_SF:prop:tory horton:rec_yds",
@@ -12656,7 +12719,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 5.0,
+   "units": -1.0
   },
   {
    "id": "2026_12_KC_BUF:prop:ray davis:rush_yds",
@@ -12696,7 +12761,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "W",
+   "actual": 1.0,
+   "units": 0.833
   },
   {
    "id": "2026_12_LV_CLE:prop:brock bowers:rec_yds",
@@ -12734,7 +12801,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "W",
+   "actual": 17.0,
+   "units": 0.901
   },
   {
    "id": "2026_12_DEN_PIT:prop:marvin mims:rush_yds",
@@ -12795,7 +12864,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "W",
+   "actual": 1.0,
+   "units": 0.877
   },
   {
    "id": "2026_12_NYG_IND:prop:jonathan taylor:rush_yds",
@@ -12814,7 +12885,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 133.0,
+   "units": -1.0
   },
   {
    "id": "2026_12_NYJ_MIA:prop:ollie gordon:rec_yds",
@@ -12833,7 +12906,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 48.0,
+   "units": -1.0
   },
   {
    "id": "2026_12_LV_CLE:prop:denzel boston:receptions",
@@ -12913,7 +12988,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "W",
+   "actual": 1.0,
+   "units": 1.15
   },
   {
    "id": "2026_12_DEN_PIT:prop:jonah coleman:rush_yds",
@@ -12953,7 +13030,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "W",
+   "actual": 23.0,
+   "units": 0.893
   },
   {
    "id": "2026_12_PHI_DAL:prop:dak prescott:pass_tds",
@@ -13012,7 +13091,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 6.0,
+   "units": -1.0
   },
   {
    "id": "2026_12_SEA_SF:prop:tory horton:receptions",
@@ -13071,7 +13152,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 13.0,
+   "units": -1.0
   },
   {
    "id": "2026_12_SEA_SF:prop:zach charbonnet:rec_yds",
@@ -13090,7 +13173,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 12.0,
+   "units": -1.0
   },
   {
    "id": "2026_12_PHI_DAL:prop:joe milton:rush_yds",
@@ -13130,7 +13215,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "W",
+   "actual": -2.0,
+   "units": 0.909
   },
   {
    "id": "2026_12_DEN_PIT:prop:adam trautman:receptions",
@@ -13170,7 +13257,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "W",
+   "actual": 10.0,
+   "units": 0.877
   },
   {
    "id": "2026_12_WAS_ARI:prop:bam knight:rec_yds",
@@ -13189,7 +13278,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "W",
+   "actual": 0.0,
+   "units": 0.98
   },
   {
    "id": "2026_12_DEN_PIT:prop:troy franklin:rec_yds",
@@ -13229,7 +13320,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "W",
+   "actual": 1.0,
+   "units": 0.725
   },
   {
    "id": "2026_12_TEN_JAX:prop:carnell tate:receptions",
@@ -13248,7 +13341,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 8.0,
+   "units": -1.0
   },
   {
    "id": "2026_12_SEA_SF:prop:jordan watkins:receptions",
@@ -13328,7 +13423,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 100.0,
+   "units": -1.0
   },
   {
    "id": "2026_12_ATL_MIN:prop:justin jefferson:receptions",
@@ -13347,7 +13444,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 8.0,
+   "units": -1.0
   },
   {
    "id": "2026_12_PHI_DAL:prop:dak prescott:rush_yds",
@@ -13408,7 +13507,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 6.0,
+   "units": -1.0
   },
   {
    "id": "2026_12_BAL_HOU:prop:woody marks:rec_yds",
@@ -13427,7 +13528,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 35.0,
+   "units": -1.0
   },
   {
    "id": "2026_12_ATL_MIN:prop:justin jefferson:rec_yds",
@@ -13446,7 +13549,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "W",
+   "actual": 74.0,
+   "units": 0.885
   },
   {
    "id": "2026_12_ATL_MIN:prop:aaron jones:rec_yds",
@@ -13465,7 +13570,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 10.0,
+   "units": -1.0
   },
   {
    "id": "2026_12_BAL_HOU:prop:derrick henry:rec_yds",
@@ -13484,7 +13591,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "W",
+   "actual": 3.0,
+   "units": 0.943
   },
   {
    "id": "2026_12_NE_LAC:prop:mack hollins:rec_yds",
@@ -13503,7 +13612,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "W",
+   "actual": 32.0,
+   "units": 0.862
   },
   {
    "id": "2026_12_SEA_SF:prop:deebo samuel:rec_yds",
@@ -13522,7 +13633,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "W",
+   "actual": 87.0,
+   "units": 0.926
   },
   {
    "id": "2026_12_TEN_JAX:prop:trevor lawrence:rush_yds",
@@ -13541,7 +13654,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 1.0,
+   "units": -1.0
   },
   {
    "id": "2026_12_PHI_DAL:prop:javonte williams:rush_yds",
@@ -13663,7 +13778,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "W",
+   "actual": 1.0,
+   "units": 0.952
   },
   {
    "id": "2026_12_DEN_PIT:prop:dk metcalf:rec_yds",
@@ -13724,7 +13841,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "W",
+   "actual": 0.0,
+   "units": 1.01
   },
   {
    "id": "2026_12_KC_BUF:prop:xavier worthy:rec_yds",
@@ -13783,7 +13902,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 110.0,
+   "units": -1.0
   },
   {
    "id": "2026_12_ATL_MIN:prop:tai felton:rec_yds",
@@ -13802,7 +13923,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 0.0,
+   "units": -1.0
   },
   {
    "id": "2026_12_DEN_PIT:prop:adam trautman:rec_yds",
@@ -13861,7 +13984,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "W",
+   "actual": 3.0,
+   "units": 0.952
   },
   {
    "id": "2026_12_CAR_TB:prop:baker mayfield:pass_tds",
@@ -13880,7 +14005,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "W",
+   "actual": 1.0,
+   "units": 0.775
   },
   {
    "id": "2026_12_ATL_MIN:prop:drake london:rec_yds",
@@ -13899,7 +14026,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 108.0,
+   "units": -1.0
   },
   {
    "id": "2026_12_CAR_TB:prop:chris godwin:rec_yds",
@@ -13918,7 +14047,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "W",
+   "actual": 39.0,
+   "units": 0.893
   },
   {
    "id": "2026_12_PHI_DAL:prop:dallas goedert:rec_yds",
@@ -13958,7 +14089,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "W",
+   "actual": 24.0,
+   "units": 0.926
   },
   {
    "id": "2026_12_NYG_IND:prop:cam skattebo:rush_yds",
@@ -13977,7 +14110,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "W",
+   "actual": 53.0,
+   "units": 0.885
   },
   {
    "id": "2026_12_LV_CLE:prop:jerry jeudy:receptions",
@@ -13996,7 +14131,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "W",
+   "actual": 5.0,
+   "units": 0.971
   },
   {
    "id": "2026_12_CAR_TB:prop:jalen coker:rec_yds",
@@ -14015,7 +14152,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 162.0,
+   "units": -1.0
   },
   {
    "id": "2026_12_NE_LAC:prop:demario douglas:rec_yds",
@@ -14034,7 +14173,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 18.0,
+   "units": -1.0
   },
   {
    "id": "2026_12_CAR_TB:prop:chris godwin:receptions",
@@ -14053,7 +14194,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "W",
+   "actual": 5.0,
+   "units": 0.943
   },
   {
    "id": "2026_12_BAL_HOU:prop:david montgomery:rec_yds",
@@ -14072,7 +14215,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 14.0,
+   "units": -1.0
   },
   {
    "id": "2026_12_CAR_TB:prop:baker mayfield:pass_yds",
@@ -14091,7 +14236,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 323.0,
+   "units": -1.0
   },
   {
    "id": "2026_12_NO_CIN:prop:chase brown:rec_yds",
@@ -14110,7 +14257,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 3.0,
+   "units": -1.0
   },
   {
    "id": "2026_12_SEA_SF:prop:brock purdy:rush_yds",
@@ -14169,7 +14318,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "W",
+   "actual": 1.0,
+   "units": 0.769
   },
   {
    "id": "2026_12_SEA_SF:prop:keenan allen:receptions",
@@ -14188,7 +14339,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 2.0,
+   "units": -1.0
   },
   {
    "id": "2026_12_KC_BUF:prop:patrick mahomes:pass_yds",
@@ -14249,7 +14402,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 58.0,
+   "units": -1.0
   },
   {
    "id": "2026_12_LV_CLE:prop:tre tucker:rec_yds",
@@ -14268,7 +14423,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 24.0,
+   "units": -1.0
   },
   {
    "id": "2026_12_SEA_SF:prop:christian mccaffrey:rec_yds",
@@ -14287,7 +14444,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 26.0,
+   "units": -1.0
   },
   {
    "id": "2026_12_BAL_HOU:prop:zay flowers:receptions",
@@ -14306,7 +14465,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "W",
+   "actual": 5.0,
+   "units": 0.714
   },
   {
    "id": "2026_12_NO_CIN:prop:jordyn tyson:rec_yds",
@@ -14325,7 +14486,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "W",
+   "actual": 38.0,
+   "units": 0.909
   },
   {
    "id": "2026_12_BAL_HOU:prop:kayshon boutte:rec_yds",
@@ -14363,7 +14526,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 22.0,
+   "units": -1.0
   },
   {
    "id": "2026_12_BAL_HOU:prop:jacoby brissett:pass_tds",
@@ -14382,7 +14547,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "W",
+   "actual": 1.0,
+   "units": 0.541
   },
   {
    "id": "2026_12_LV_CLE:prop:dylan sampson:rec_yds",
@@ -14401,7 +14568,9 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 20.0,
+   "units": -1.0
   },
   {
    "id": "2026_12_DEN_PIT:prop:bo nix:rush_yds",
@@ -14441,18 +14610,20 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 22.0,
+   "units": -1.0
   }
  ],
  "summary": {
   "model": {
-   "w": 14,
-   "l": 26,
+   "w": 15,
+   "l": 28,
    "p": 1,
-   "units": -13.274,
-   "n": 41,
-   "avg_clv": 0.512,
-   "beat_close": 0.293
+   "units": -14.365,
+   "n": 44,
+   "avg_clv": 0.375,
+   "beat_close": 0.295
   },
   "model:spread": {
    "w": 5,
@@ -14464,38 +14635,38 @@
    "beat_close": 0.368
   },
   "all": {
-   "w": 295,
-   "l": 278,
+   "w": 334,
+   "l": 323,
    "p": 1,
-   "units": -3.126,
-   "n": 574,
-   "avg_clv": 0.381,
-   "beat_close": 0.446
+   "units": -12.812,
+   "n": 658,
+   "avg_clv": 0.286,
+   "beat_close": 0.441
   },
   "model:total": {
-   "w": 9,
-   "l": 12,
+   "w": 10,
+   "l": 14,
    "p": 1,
-   "units": -3.819,
-   "n": 22,
-   "avg_clv": 0.227,
-   "beat_close": 0.227
+   "units": -4.91,
+   "n": 25,
+   "avg_clv": 0.02,
+   "beat_close": 0.24
   },
   "prop": {
-   "w": 279,
-   "l": 239,
+   "w": 317,
+   "l": 282,
    "p": 0,
-   "units": 12.248,
-   "n": 518,
+   "units": 3.653,
+   "n": 599,
    "avg_clv": null,
    "beat_close": null
   },
   "prop:prop": {
-   "w": 279,
-   "l": 239,
+   "w": 317,
+   "l": 282,
    "p": 0,
-   "units": 12.248,
-   "n": 518,
+   "units": 3.653,
+   "n": 599,
    "avg_clv": null,
    "beat_close": null
   },
