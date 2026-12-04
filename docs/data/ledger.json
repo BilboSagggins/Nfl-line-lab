@@ -11801,7 +11801,7 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "void"
   },
   {
    "id": "2026_12_LV_CLE:prop:jack bech:rec_yds",
@@ -11988,7 +11988,7 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "void"
   },
   {
    "id": "2026_12_PHI_DAL:prop:zach ertz:rec_yds",
@@ -12700,7 +12700,7 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "void"
   },
   {
    "id": "2026_12_ATL_MIN:prop:tj hockenson:receptions",
@@ -12782,7 +12782,7 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "void"
   },
   {
    "id": "2026_12_NYG_IND:prop:deion burks:rec_yds",
@@ -12927,7 +12927,7 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "void"
   },
   {
    "id": "2026_12_KC_BUF:prop:ty johnson:rec_yds",
@@ -13072,7 +13072,7 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "void"
   },
   {
    "id": "2026_12_CAR_TB:prop:jalen coker:receptions",
@@ -13112,7 +13112,7 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "void"
   },
   {
    "id": "2026_12_DEN_PIT:prop:jaylen warren:rush_yds",
@@ -13362,7 +13362,7 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "void"
   },
   {
    "id": "2026_12_PHI_DAL:prop:dak prescott:pass_yds",
@@ -13738,7 +13738,7 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "void"
   },
   {
    "id": "2026_12_DEN_PIT:prop:roman wilson:receptions",
@@ -13883,7 +13883,7 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "void"
   },
   {
    "id": "2026_12_BAL_HOU:prop:zay flowers:rec_yds",
@@ -13965,7 +13965,7 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "void"
   },
   {
    "id": "2026_12_NYG_IND:prop:jonathan taylor:receptions",
@@ -14278,7 +14278,7 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "void"
   },
   {
    "id": "2026_12_PHI_DAL:prop:will shipley:rec_yds",
@@ -14507,7 +14507,7 @@
    "season": 2026,
    "week": 12,
    "made_at": "2026-11-26T22:07:55.651364+00:00",
-   "result": "pending"
+   "result": "void"
   },
   {
    "id": "2026_12_CAR_TB:prop:chuba hubbard:rec_yds",
@@ -14613,6 +14613,125 @@
    "result": "L",
    "actual": 22.0,
    "units": -1.0
+  },
+  {
+   "id": "2026_14_MIN_NE:model:spread",
+   "game_id": "2026_14_MIN_NE",
+   "kind": "model",
+   "market": "spread",
+   "side": "home",
+   "line": 5.0,
+   "price": -110,
+   "book": "consensus",
+   "conf": "High",
+   "edge": 5.45,
+   "desc": "NE +5 (MIN @ NE)",
+   "season": 2026,
+   "week": 14,
+   "made_at": "2026-12-04T08:15:01.581029+00:00",
+   "result": "pending"
+  },
+  {
+   "id": "2026_14_CHI_MIA:model:spread",
+   "game_id": "2026_14_CHI_MIA",
+   "kind": "model",
+   "market": "spread",
+   "side": "home",
+   "line": 16.0,
+   "price": -110,
+   "book": "consensus",
+   "conf": "High",
+   "edge": 7.69,
+   "desc": "MIA +16 (CHI @ MIA)",
+   "season": 2026,
+   "week": 14,
+   "made_at": "2026-12-04T08:15:01.581029+00:00",
+   "result": "pending"
+  },
+  {
+   "id": "2026_14_DEN_NYJ:model:spread",
+   "game_id": "2026_14_DEN_NYJ",
+   "kind": "model",
+   "market": "spread",
+   "side": "home",
+   "line": 3.0,
+   "price": -110,
+   "book": "consensus",
+   "conf": "Medium",
+   "edge": 3.24,
+   "desc": "NYJ +3 (DEN @ NYJ)",
+   "season": 2026,
+   "week": 14,
+   "made_at": "2026-12-04T08:15:01.581029+00:00",
+   "result": "pending"
+  },
+  {
+   "id": "2026_14_DEN_NYJ:value:total:under",
+   "game_id": "2026_14_DEN_NYJ",
+   "kind": "value",
+   "market": "total",
+   "side": "under",
+   "line": 42.5,
+   "price": 100,
+   "book": "FanDuel",
+   "conf": null,
+   "edge": 0.03,
+   "desc": "Under 42.5 +100 @ FanDuel (DEN @ NYJ)",
+   "season": 2026,
+   "week": 14,
+   "made_at": "2026-12-04T08:15:01.581029+00:00",
+   "result": "pending"
+  },
+  {
+   "id": "2026_14_IND_PHI:value:spread:home",
+   "game_id": "2026_14_IND_PHI",
+   "kind": "value",
+   "market": "spread",
+   "side": "home",
+   "line": -3.0,
+   "price": -110,
+   "book": "LowVig.ag",
+   "conf": null,
+   "edge": 0.04,
+   "desc": "PHI -3 -110 @ LowVig.ag (IND @ PHI)",
+   "season": 2026,
+   "week": 14,
+   "made_at": "2026-12-04T08:15:01.581029+00:00",
+   "result": "pending"
+  },
+  {
+   "id": "2026_14_LAC_LV:model:spread",
+   "game_id": "2026_14_LAC_LV",
+   "kind": "model",
+   "market": "spread",
+   "side": "home",
+   "line": -3.5,
+   "price": -110,
+   "book": "consensus",
+   "conf": "Medium",
+   "edge": 3.53,
+   "desc": "LV -3.5 (LAC @ LV)",
+   "season": 2026,
+   "week": 14,
+   "made_at": "2026-12-04T08:15:01.581029+00:00",
+   "result": "pending"
+  },
+  {
+   "id": "2026_14_NYG_SEA:value:spread:home",
+   "game_id": "2026_14_NYG_SEA",
+   "kind": "value",
+   "market": "spread",
+   "side": "home",
+   "line": -7.0,
+   "price": 110,
+   "book": "LowVig.ag",
+   "conf": null,
+   "edge": 0.036,
+   "desc": "SEA -7 +110 @ LowVig.ag (NYG @ SEA)",
+   "season": 2026,
+   "week": 14,
+   "made_at": "2026-12-04T08:15:01.581029+00:00",
+   "result": "pending"
   }
  ],
  "summary": {
