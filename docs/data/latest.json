@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-04T08:15:01.919398+00:00",
- "mode": "thursday",
+ "generated": "2026-12-06T22:08:57.540023+00:00",
+ "mode": "sunday",
  "season": 2026,
  "week": 14,
- "credits_remaining": "497",
+ "credits_remaining": "494",
  "games": [
   {
    "game_id": "2026_14_MIN_NE",
@@ -12,7 +12,7 @@
    "gametime": "20:15",
    "home": "NE",
    "away": "MIN",
-   "kickoff": "2026-12-11T01:15:00Z",
+   "kickoff": null,
    "stadium": "Gillette Stadium",
    "home_qb": "Tommy DeVito",
    "away_qb": "Kirk Cousins",
@@ -21,173 +21,21 @@
     "away": false
    },
    "market": {
-    "home_line": 5.0,
-    "total": 38.5,
-    "ml_home": 225.0,
-    "ml_away": -275.0,
-    "source": "6 sportsbooks (median)"
+    "home_line": null,
+    "total": null,
+    "ml_home": null,
+    "ml_away": null,
+    "source": "nflverse consensus"
    },
    "model": {
     "home_pts": 20.8,
-    "away_pts": 20.4,
+    "away_pts": 20.3,
     "margin": 0.5,
-    "total": 41.2,
-    "p_home": 0.514
+    "total": 41.1,
+    "p_home": 0.515
    },
-   "leans": {
-    "spread": {
-     "side": "home",
-     "line": 5.0,
-     "edge": 5.45,
-     "p": 0.66,
-     "conf": "High"
-    },
-    "total": {
-     "side": "over",
-     "line": 38.5,
-     "edge": 2.67,
-     "p": 0.583,
-     "conf": "Low"
-    },
-    "ml": {
-     "side": "home",
-     "price": 225.0,
-     "p": 0.514,
-     "market_p": 0.296,
-     "diff": 0.218,
-     "ev": 0.67,
-     "conf": "High"
-    }
-   },
-   "books": {
-    "by_book": {
-     "DraftKings": {
-      "ml": {
-       "home": 232,
-       "away": -284
-      },
-      "spread": {
-       "home": 6.0,
-       "home_price": -110,
-       "away_price": -110
-      },
-      "total": {
-       "line": 39.5,
-       "over": -102,
-       "under": -117
-      }
-     },
-     "BetUS": {
-      "spread": {
-       "home": 5.0,
-       "home_price": -110,
-       "away_price": -110
-      },
-      "total": {
-       "line": 38.0,
-       "over": -110,
-       "under": -110
-      }
-     },
-     "FanDuel": {
-      "ml": {
-       "home": 225,
-       "away": -275
-      },
-      "spread": {
-       "home": 6.5,
-       "home_price": -110,
-       "away_price": -110
-      },
-      "total": {
-       "line": 38.5,
-       "over": -110,
-       "under": -110
-      }
-     },
-     "BetOnline.ag": {
-      "spread": {
-       "home": 5.0,
-       "home_price": -105,
-       "away_price": -115
-      },
-      "total": {
-       "line": 38.5,
-       "over": -110,
-       "under": -110
-      }
-     },
-     "LowVig.ag": {
-      "spread": {
-       "home": 5.0,
-       "home_price": 100,
-       "away_price": -110
-      },
-      "total": {
-       "line": 38.5,
-       "over": -107,
-       "under": -107
-      }
-     },
-     "BetRivers": {
-      "ml": {
-       "home": 215,
-       "away": -275
-      },
-      "spread": {
-       "home": 6.5,
-       "home_price": -113,
-       "away_price": -108
-      },
-      "total": {
-       "line": 38.5,
-       "over": -112,
-       "under": -109
-      }
-     }
-    },
-    "spread": {
-     "home_line": 5.0,
-     "fair_home": 0.4891657638136511,
-     "best_home": {
-      "book": "FanDuel",
-      "line": 6.5,
-      "price": -110
-     },
-     "best_away": {
-      "book": "BetUS",
-      "line": -5.0,
-      "price": -110
-     }
-    },
-    "total": {
-     "line": 38.5,
-     "fair_over": 0.5,
-     "best_over": {
-      "book": "BetUS",
-      "line": 38.0,
-      "price": -110
-     },
-     "best_under": {
-      "book": "DraftKings",
-      "line": 39.5,
-      "price": -117
-     }
-    },
-    "ml": {
-     "fair_home": 0.29556650246305427,
-     "home": 225,
-     "away": -275,
-     "best_home": {
-      "book": "DraftKings",
-      "price": 232
-     },
-     "best_away": {
-      "book": "FanDuel",
-      "price": -275
-     }
-    }
-   },
+   "leans": {},
+   "books": {},
    "value": [],
    "context": {
     "rest": {
@@ -315,182 +163,30 @@
    "gametime": "13:00",
    "home": "CLE",
    "away": "ATL",
-   "kickoff": "2026-12-13T18:00:00Z",
+   "kickoff": null,
    "stadium": "Huntington Bank Field",
    "home_qb": "Shedeur Sanders",
    "away_qb": "Michael Penix Jr.",
    "qb_change": {
-    "home": true,
-    "away": false
+    "home": false,
+    "away": true
    },
    "market": {
-    "home_line": -1.5,
-    "total": 40.5,
-    "ml_home": -120.0,
-    "ml_away": -100.0,
-    "source": "6 sportsbooks (median)"
+    "home_line": null,
+    "total": null,
+    "ml_home": null,
+    "ml_away": null,
+    "source": "nflverse consensus"
    },
    "model": {
-    "home_pts": 21.2,
-    "away_pts": 19.3,
-    "margin": 1.9,
-    "total": 40.4,
-    "p_home": 0.556
+    "home_pts": 22.6,
+    "away_pts": 17.1,
+    "margin": 5.5,
+    "total": 39.6,
+    "p_home": 0.66
    },
-   "leans": {
-    "spread": {
-     "side": "home",
-     "line": -1.5,
-     "edge": 0.36,
-     "p": 0.511,
-     "conf": "Pass"
-    },
-    "total": {
-     "side": "under",
-     "line": 40.5,
-     "edge": 0.06,
-     "p": 0.502,
-     "conf": "Pass"
-    },
-    "ml": {
-     "side": "home",
-     "price": -120.0,
-     "p": 0.556,
-     "market_p": 0.522,
-     "diff": 0.034,
-     "ev": 0.019,
-     "conf": "Low"
-    }
-   },
-   "books": {
-    "by_book": {
-     "DraftKings": {
-      "ml": {
-       "home": -115,
-       "away": -103
-      },
-      "spread": {
-       "home": -1.5,
-       "home_price": -105,
-       "away_price": -115
-      },
-      "total": {
-       "line": 40.5,
-       "over": -110,
-       "under": -109
-      }
-     },
-     "FanDuel": {
-      "ml": {
-       "home": -120,
-       "away": 102
-      },
-      "spread": {
-       "home": -1.5,
-       "home_price": -110,
-       "away_price": -110
-      },
-      "total": {
-       "line": 40.5,
-       "over": -115,
-       "under": -105
-      }
-     },
-     "BetUS": {
-      "spread": {
-       "home": -1.5,
-       "home_price": -115,
-       "away_price": -105
-      },
-      "total": {
-       "line": 40.5,
-       "over": -110,
-       "under": -110
-      }
-     },
-     "LowVig.ag": {
-      "spread": {
-       "home": -1.5,
-       "home_price": -110,
-       "away_price": 100
-      },
-      "total": {
-       "line": 40.5,
-       "over": -107,
-       "under": -107
-      }
-     },
-     "BetOnline.ag": {
-      "spread": {
-       "home": -1.5,
-       "home_price": -115,
-       "away_price": -105
-      },
-      "total": {
-       "line": 40.5,
-       "over": -110,
-       "under": -110
-      }
-     },
-     "BetRivers": {
-      "ml": {
-       "home": -122,
-       "away": 100
-      },
-      "spread": {
-       "home": -1.5,
-       "home_price": -110,
-       "away_price": -110
-      },
-      "total": {
-       "line": 40.5,
-       "over": -109,
-       "under": -112
-      }
-     }
-    },
-    "spread": {
-     "home_line": -1.5,
-     "fair_home": 0.5054171180931744,
-     "best_home": {
-      "book": "DraftKings",
-      "line": -1.5,
-      "price": -105
-     },
-     "best_away": {
-      "book": "LowVig.ag",
-      "line": 1.5,
-      "price": 100
-     }
-    },
-    "total": {
-     "line": 40.5,
-     "fair_over": 0.5,
-     "best_over": {
-      "book": "LowVig.ag",
-      "line": 40.5,
-      "price": -107
-     },
-     "best_under": {
-      "book": "FanDuel",
-      "line": 40.5,
-      "price": -105
-     }
-    },
-    "ml": {
-     "fair_home": 0.5236051502145922,
-     "home": -120,
-     "away": -100,
-     "best_home": {
-      "book": "DraftKings",
-      "price": -115
-     },
-     "best_away": {
-      "book": "FanDuel",
-      "price": 102
-     }
-    }
-   },
+   "leans": {},
+   "books": {},
    "value": [],
    "context": {
     "rest": {
@@ -502,24 +198,15 @@
     "temp": null,
     "div_game": false,
     "net_epa": {
-     "home": -0.041,
-     "away": -0.087
+     "home": -0.001,
+     "away": -0.09
     },
     "qb_epa": {
-     "home": -0.107,
-     "away": -0.071
+     "home": -0.087,
+     "away": -0.074
     },
     "form": {
      "home": [
-      {
-       "opp": "TEN",
-       "home": false,
-       "pf": 27,
-       "pa": 24,
-       "res": "W",
-       "ats": "W",
-       "ou": "O"
-      },
       {
        "opp": "PIT",
        "home": false,
@@ -555,18 +242,18 @@
        "res": "L",
        "ats": "L",
        "ou": "U"
-      }
-     ],
-     "away": [
+      },
       {
-       "opp": "SF",
+       "opp": "CIN",
        "home": true,
-       "pf": 29,
-       "pa": 20,
+       "pf": 27,
+       "pa": 10,
        "res": "W",
        "ats": "W",
        "ou": "U"
-      },
+      }
+     ],
+     "away": [
       {
        "opp": "TB",
        "home": false,
@@ -602,6 +289,15 @@
        "res": "L",
        "ats": "L",
        "ou": "O"
+      },
+      {
+       "opp": "DET",
+       "home": true,
+       "pf": 12,
+       "pa": 20,
+       "res": "L",
+       "ats": "L",
+       "ou": "U"
       }
      ]
     },
@@ -618,7 +314,7 @@
    "gametime": "13:00",
    "home": "MIA",
    "away": "CHI",
-   "kickoff": "2026-12-13T18:00:00Z",
+   "kickoff": null,
    "stadium": "Hard Rock Stadium",
    "home_qb": "Kyle McCord",
    "away_qb": "Caleb Williams",
@@ -627,173 +323,21 @@
     "away": false
    },
    "market": {
-    "home_line": 16.0,
-    "total": 43.5,
-    "ml_home": 950.0,
-    "ml_away": -1800.0,
-    "source": "6 sportsbooks (median)"
+    "home_line": null,
+    "total": null,
+    "ml_home": null,
+    "ml_away": null,
+    "source": "nflverse consensus"
    },
    "model": {
-    "home_pts": 17.4,
-    "away_pts": 25.8,
-    "margin": -8.3,
-    "total": 43.2,
-    "p_home": 0.264
+    "home_pts": 16.5,
+    "away_pts": 26.1,
+    "margin": -9.6,
+    "total": 42.6,
+    "p_home": 0.234
    },
-   "leans": {
-    "spread": {
-     "side": "home",
-     "line": 16.0,
-     "edge": 7.69,
-     "p": 0.72,
-     "conf": "High"
-    },
-    "total": {
-     "side": "under",
-     "line": 43.5,
-     "edge": 0.29,
-     "p": 0.509,
-     "conf": "Pass"
-    },
-    "ml": {
-     "side": "home",
-     "price": 950.0,
-     "p": 0.264,
-     "market_p": 0.091,
-     "diff": 0.173,
-     "ev": 1.776,
-     "conf": "High"
-    }
-   },
-   "books": {
-    "by_book": {
-     "DraftKings": {
-      "ml": {
-       "home": 770,
-       "away": -1240
-      },
-      "spread": {
-       "home": 15.5,
-       "home_price": -109,
-       "away_price": -110
-      },
-      "total": {
-       "line": 44.5,
-       "over": -110,
-       "under": -110
-      }
-     },
-     "FanDuel": {
-      "ml": {
-       "home": 980,
-       "away": -1800
-      },
-      "spread": {
-       "home": 15.5,
-       "home_price": 100,
-       "away_price": -120
-      },
-      "total": {
-       "line": 43.5,
-       "over": -115,
-       "under": -105
-      }
-     },
-     "BetUS": {
-      "spread": {
-       "home": 16.0,
-       "home_price": -115,
-       "away_price": -105
-      },
-      "total": {
-       "line": 44.0,
-       "over": -110,
-       "under": -110
-      }
-     },
-     "LowVig.ag": {
-      "spread": {
-       "home": 16.0,
-       "home_price": -110,
-       "away_price": 100
-      },
-      "total": {
-       "line": 43.5,
-       "over": -107,
-       "under": -107
-      }
-     },
-     "BetOnline.ag": {
-      "spread": {
-       "home": 16.0,
-       "home_price": -115,
-       "away_price": -105
-      },
-      "total": {
-       "line": 43.5,
-       "over": -110,
-       "under": -110
-      }
-     },
-     "BetRivers": {
-      "ml": {
-       "home": 950,
-       "away": -2000
-      },
-      "spread": {
-       "home": 16.0,
-       "home_price": -110,
-       "away_price": -110
-      },
-      "total": {
-       "line": 43.5,
-       "over": -117,
-       "under": -105
-      }
-     }
-    },
-    "spread": {
-     "home_line": 16.0,
-     "fair_home": 0.5108342361863488,
-     "best_home": {
-      "book": "LowVig.ag",
-      "line": 16.0,
-      "price": -110
-     },
-     "best_away": {
-      "book": "DraftKings",
-      "line": -15.5,
-      "price": -110
-     }
-    },
-    "total": {
-     "line": 43.5,
-     "fair_over": 0.5054171180931744,
-     "best_over": {
-      "book": "LowVig.ag",
-      "line": 43.5,
-      "price": -107
-     },
-     "best_under": {
-      "book": "DraftKings",
-      "line": 44.5,
-      "price": -110
-     }
-    },
-    "ml": {
-     "fair_home": 0.09090909090909093,
-     "home": 950,
-     "away": -1800,
-     "best_home": {
-      "book": "FanDuel",
-      "price": 980
-     },
-     "best_away": {
-      "book": "DraftKings",
-      "price": -1240
-     }
-    }
-   },
+   "leans": {},
+   "books": {},
    "value": [],
    "context": {
     "rest": {
@@ -806,11 +350,11 @@
     "div_game": false,
     "net_epa": {
      "home": -0.116,
-     "away": 0.06
+     "away": 0.095
     },
     "qb_epa": {
      "home": -0.127,
-     "away": 0.03
+     "away": 0.033
     },
     "form": {
      "home": [
@@ -862,15 +406,6 @@
      ],
      "away": [
       {
-       "opp": "NE",
-       "home": true,
-       "pf": 30,
-       "pa": 24,
-       "res": "W",
-       "ats": "W",
-       "ou": "O"
-      },
-      {
        "opp": "SEA",
        "home": false,
        "pf": 34,
@@ -905,6 +440,15 @@
        "res": "W",
        "ats": "W",
        "ou": "O"
+      },
+      {
+       "opp": "JAX",
+       "home": true,
+       "pf": 27,
+       "pa": 9,
+       "res": "W",
+       "ats": "W",
+       "ou": "U"
       }
      ]
     },
@@ -921,7 +465,7 @@
    "gametime": "13:00",
    "home": "NYJ",
    "away": "DEN",
-   "kickoff": "2026-12-13T18:00:00Z",
+   "kickoff": null,
    "stadium": "MetLife Stadium",
    "home_qb": "Geno Smith",
    "away_qb": "Bo Nix",
@@ -930,184 +474,22 @@
     "away": false
    },
    "market": {
-    "home_line": 3.0,
-    "total": 42.0,
-    "ml_home": 144.0,
-    "ml_away": -172.0,
-    "source": "6 sportsbooks (median)"
+    "home_line": null,
+    "total": null,
+    "ml_home": null,
+    "ml_away": null,
+    "source": "nflverse consensus"
    },
    "model": {
-    "home_pts": 22.1,
-    "away_pts": 21.9,
-    "margin": 0.2,
+    "home_pts": 22.2,
+    "away_pts": 21.8,
+    "margin": 0.4,
     "total": 44.0,
-    "p_home": 0.507
+    "p_home": 0.511
    },
-   "leans": {
-    "spread": {
-     "side": "home",
-     "line": 3.0,
-     "edge": 3.24,
-     "p": 0.597,
-     "conf": "Medium"
-    },
-    "total": {
-     "side": "over",
-     "line": 42.0,
-     "edge": 2.01,
-     "p": 0.562,
-     "conf": "Low"
-    },
-    "ml": {
-     "side": "home",
-     "price": 144.0,
-     "p": 0.507,
-     "market_p": 0.393,
-     "diff": 0.114,
-     "ev": 0.238,
-     "conf": "High"
-    }
-   },
-   "books": {
-    "by_book": {
-     "DraftKings": {
-      "ml": {
-       "home": 148,
-       "away": -176
-      },
-      "spread": {
-       "home": 3.5,
-       "home_price": -115,
-       "away_price": -104
-      },
-      "total": {
-       "line": 42.5,
-       "over": -110,
-       "under": -110
-      }
-     },
-     "FanDuel": {
-      "ml": {
-       "home": 144,
-       "away": -172
-      },
-      "spread": {
-       "home": 3.0,
-       "home_price": -105,
-       "away_price": -115
-      },
-      "total": {
-       "line": 42.5,
-       "over": -120,
-       "under": 100
-      }
-     },
-     "BetUS": {
-      "spread": {
-       "home": 3.0,
-       "home_price": -105,
-       "away_price": -115
-      },
-      "total": {
-       "line": 42.0,
-       "over": -110,
-       "under": -110
-      }
-     },
-     "LowVig.ag": {
-      "spread": {
-       "home": 3.0,
-       "home_price": 100,
-       "away_price": -110
-      },
-      "total": {
-       "line": 42.0,
-       "over": -107,
-       "under": -107
-      }
-     },
-     "BetOnline.ag": {
-      "spread": {
-       "home": 3.0,
-       "home_price": -105,
-       "away_price": -115
-      },
-      "total": {
-       "line": 42.0,
-       "over": -110,
-       "under": -110
-      }
-     },
-     "BetRivers": {
-      "ml": {
-       "home": 138,
-       "away": -167
-      },
-      "spread": {
-       "home": 3.0,
-       "home_price": -103,
-       "away_price": -120
-      },
-      "total": {
-       "line": 42.5,
-       "over": -110,
-       "under": -110
-      }
-     }
-    },
-    "spread": {
-     "home_line": 3.0,
-     "fair_home": 0.4891657638136511,
-     "best_home": {
-      "book": "DraftKings",
-      "line": 3.5,
-      "price": -115
-     },
-     "best_away": {
-      "book": "LowVig.ag",
-      "line": -3.0,
-      "price": -110
-     }
-    },
-    "total": {
-     "line": 42.0,
-     "fair_over": 0.5,
-     "best_over": {
-      "book": "LowVig.ag",
-      "line": 42.0,
-      "price": -107
-     },
-     "best_under": {
-      "book": "FanDuel",
-      "line": 42.5,
-      "price": 100
-     }
-    },
-    "ml": {
-     "fair_home": 0.39324543141337037,
-     "home": 144,
-     "away": -172,
-     "best_home": {
-      "book": "DraftKings",
-      "price": 148
-     },
-     "best_away": {
-      "book": "BetRivers",
-      "price": -167
-     }
-    }
-   },
-   "value": [
-    {
-     "market": "total",
-     "side": "under",
-     "line": 42.5,
-     "price": 100,
-     "book": "FanDuel",
-     "ev": 0.03,
-     "fair_p": 0.515
-    }
-   ],
+   "leans": {},
+   "books": {},
+   "value": [],
    "context": {
     "rest": {
      "home": 14,
@@ -1234,182 +616,30 @@
    "gametime": "13:00",
    "home": "WAS",
    "away": "HOU",
-   "kickoff": "2026-12-13T18:00:00Z",
+   "kickoff": null,
    "stadium": "Northwest Stadium",
    "home_qb": "Jayden Daniels",
    "away_qb": "C.J. Stroud",
    "qb_change": {
-    "home": false,
+    "home": true,
     "away": false
    },
    "market": {
-    "home_line": 1.5,
-    "total": 45.5,
-    "ml_home": 112.0,
-    "ml_away": -136.0,
-    "source": "6 sportsbooks (median)"
+    "home_line": null,
+    "total": null,
+    "ml_home": null,
+    "ml_away": null,
+    "source": "nflverse consensus"
    },
    "model": {
-    "home_pts": 22.3,
-    "away_pts": 23.0,
-    "margin": -0.8,
-    "total": 45.3,
-    "p_home": 0.476
+    "home_pts": 21.1,
+    "away_pts": 24.0,
+    "margin": -2.9,
+    "total": 45.1,
+    "p_home": 0.413
    },
-   "leans": {
-    "spread": {
-     "side": "home",
-     "line": 1.5,
-     "edge": 0.71,
-     "p": 0.521,
-     "conf": "Pass"
-    },
-    "total": {
-     "side": "under",
-     "line": 45.5,
-     "edge": 0.19,
-     "p": 0.506,
-     "conf": "Pass"
-    },
-    "ml": {
-     "side": "home",
-     "price": 112.0,
-     "p": 0.476,
-     "market_p": 0.45,
-     "diff": 0.026,
-     "ev": 0.009,
-     "conf": "Pass"
-    }
-   },
-   "books": {
-    "by_book": {
-     "DraftKings": {
-      "ml": {
-       "home": 116,
-       "away": -138
-      },
-      "spread": {
-       "home": 2.5,
-       "home_price": -110,
-       "away_price": -109
-      },
-      "total": {
-       "line": 46.5,
-       "over": -110,
-       "under": -110
-      }
-     },
-     "FanDuel": {
-      "ml": {
-       "home": 110,
-       "away": -130
-      },
-      "spread": {
-       "home": 1.5,
-       "home_price": -105,
-       "away_price": -115
-      },
-      "total": {
-       "line": 45.5,
-       "over": -110,
-       "under": -110
-      }
-     },
-     "BetUS": {
-      "spread": {
-       "home": 2.5,
-       "home_price": -110,
-       "away_price": -110
-      },
-      "total": {
-       "line": 45.5,
-       "over": -110,
-       "under": -110
-      }
-     },
-     "BetOnline.ag": {
-      "spread": {
-       "home": 1.5,
-       "home_price": -110,
-       "away_price": -110
-      },
-      "total": {
-       "line": 45.5,
-       "over": -115,
-       "under": -105
-      }
-     },
-     "LowVig.ag": {
-      "spread": {
-       "home": 1.5,
-       "home_price": -105,
-       "away_price": -105
-      },
-      "total": {
-       "line": 45.5,
-       "over": -113,
-       "under": -102
-      }
-     },
-     "BetRivers": {
-      "ml": {
-       "home": 112,
-       "away": -136
-      },
-      "spread": {
-       "home": 2.5,
-       "home_price": -113,
-       "away_price": -109
-      },
-      "total": {
-       "line": 46.5,
-       "over": -109,
-       "under": -112
-      }
-     }
-    },
-    "spread": {
-     "home_line": 1.5,
-     "fair_home": 0.5,
-     "best_home": {
-      "book": "DraftKings",
-      "line": 2.5,
-      "price": -110
-     },
-     "best_away": {
-      "book": "LowVig.ag",
-      "line": -1.5,
-      "price": -105
-     }
-    },
-    "total": {
-     "line": 45.5,
-     "fair_over": 0.5054171180931744,
-     "best_over": {
-      "book": "FanDuel",
-      "line": 45.5,
-      "price": -110
-     },
-     "best_under": {
-      "book": "DraftKings",
-      "line": 46.5,
-      "price": -110
-     }
-    },
-    "ml": {
-     "fair_home": 0.4501068050045774,
-     "home": 112,
-     "away": -136,
-     "best_home": {
-      "book": "DraftKings",
-      "price": 116
-     },
-     "best_away": {
-      "book": "FanDuel",
-      "price": -130
-     }
-    }
-   },
+   "leans": {},
+   "books": {},
    "value": [],
    "context": {
     "rest": {
@@ -1421,24 +651,15 @@
     "temp": null,
     "div_game": false,
     "net_epa": {
-     "home": -0.018,
+     "home": -0.041,
      "away": 0.043
     },
     "qb_epa": {
-     "home": -0.024,
+     "home": -0.032,
      "away": 0.043
     },
     "form": {
      "home": [
-      {
-       "opp": "PHI",
-       "home": true,
-       "pf": 27,
-       "pa": 10,
-       "res": "W",
-       "ats": "W",
-       "ou": "U"
-      },
       {
        "opp": "LA",
        "home": true,
@@ -1473,6 +694,15 @@
        "pa": 17,
        "res": "W",
        "ats": "W",
+       "ou": "O"
+      },
+      {
+       "opp": "TEN",
+       "home": false,
+       "pf": 20,
+       "pa": 27,
+       "res": "L",
+       "ats": "L",
        "ou": "O"
       }
      ],
@@ -1537,7 +767,7 @@
    "gametime": "13:00",
    "home": "PHI",
    "away": "IND",
-   "kickoff": "2026-12-13T18:00:00Z",
+   "kickoff": null,
    "stadium": "Lincoln Financial Field",
    "home_qb": "Joe Milton III",
    "away_qb": "Anthony Richardson",
@@ -1546,184 +776,22 @@
     "away": false
    },
    "market": {
-    "home_line": -3.5,
-    "total": 42.5,
-    "ml_home": -190.0,
-    "ml_away": 155.0,
-    "source": "6 sportsbooks (median)"
+    "home_line": null,
+    "total": null,
+    "ml_home": null,
+    "ml_away": null,
+    "source": "nflverse consensus"
    },
    "model": {
     "home_pts": 22.0,
     "away_pts": 20.1,
-    "margin": 1.9,
-    "total": 42.2,
-    "p_home": 0.557
+    "margin": 1.8,
+    "total": 42.1,
+    "p_home": 0.555
    },
-   "leans": {
-    "spread": {
-     "side": "away",
-     "line": 3.5,
-     "edge": 1.61,
-     "p": 0.548,
-     "conf": "Low"
-    },
-    "total": {
-     "side": "under",
-     "line": 42.5,
-     "edge": 0.35,
-     "p": 0.511,
-     "conf": "Pass"
-    },
-    "ml": {
-     "side": "away",
-     "price": 155.0,
-     "p": 0.443,
-     "market_p": 0.374,
-     "diff": 0.069,
-     "ev": 0.13,
-     "conf": "Medium"
-    }
-   },
-   "books": {
-    "by_book": {
-     "DraftKings": {
-      "ml": {
-       "home": -185,
-       "away": 155
-      },
-      "spread": {
-       "home": -3.5,
-       "home_price": -110,
-       "away_price": -109
-      },
-      "total": {
-       "line": 42.5,
-       "over": -110,
-       "under": -110
-      }
-     },
-     "BetUS": {
-      "spread": {
-       "home": -3.0,
-       "home_price": -115,
-       "away_price": -105
-      },
-      "total": {
-       "line": 42.5,
-       "over": -110,
-       "under": -110
-      }
-     },
-     "FanDuel": {
-      "ml": {
-       "home": -190,
-       "away": 160
-      },
-      "spread": {
-       "home": -3.5,
-       "home_price": -110,
-       "away_price": -110
-      },
-      "total": {
-       "line": 42.5,
-       "over": -110,
-       "under": -110
-      }
-     },
-     "BetOnline.ag": {
-      "spread": {
-       "home": -3.0,
-       "home_price": -115,
-       "away_price": -105
-      },
-      "total": {
-       "line": 42.5,
-       "over": -110,
-       "under": -110
-      }
-     },
-     "LowVig.ag": {
-      "spread": {
-       "home": -3.0,
-       "home_price": -110,
-       "away_price": 100
-      },
-      "total": {
-       "line": 42.5,
-       "over": -107,
-       "under": -107
-      }
-     },
-     "BetRivers": {
-      "ml": {
-       "home": -190,
-       "away": 155
-      },
-      "spread": {
-       "home": -3.5,
-       "home_price": -108,
-       "away_price": -113
-      },
-      "total": {
-       "line": 42.5,
-       "over": -112,
-       "under": -109
-      }
-     }
-    },
-    "spread": {
-     "home_line": -3.5,
-     "fair_home": 0.5,
-     "best_home": {
-      "book": "LowVig.ag",
-      "line": -3.0,
-      "price": -110
-     },
-     "best_away": {
-      "book": "DraftKings",
-      "line": 3.5,
-      "price": -109
-     }
-    },
-    "total": {
-     "line": 42.5,
-     "fair_over": 0.5,
-     "best_over": {
-      "book": "LowVig.ag",
-      "line": 42.5,
-      "price": -107
-     },
-     "best_under": {
-      "book": "LowVig.ag",
-      "line": 42.5,
-      "price": -107
-     }
-    },
-    "ml": {
-     "fair_home": 0.6255648805681084,
-     "home": -190,
-     "away": 155,
-     "best_home": {
-      "book": "DraftKings",
-      "price": -185
-     },
-     "best_away": {
-      "book": "FanDuel",
-      "price": 160
-     }
-    }
-   },
-   "value": [
-    {
-     "market": "spread",
-     "side": "home",
-     "line": -3.0,
-     "price": -110,
-     "book": "LowVig.ag",
-     "ev": 0.04,
-     "fair_p": 0.545
-    }
-   ],
+   "leans": {},
+   "books": {},
+   "value": [],
    "context": {
     "rest": {
      "home": 7,
@@ -1850,7 +918,7 @@
    "gametime": "13:00",
    "home": "CIN",
    "away": "KC",
-   "kickoff": "2026-12-13T18:00:00Z",
+   "kickoff": null,
    "stadium": "Paycor Stadium",
    "home_qb": "Joe Burrow",
    "away_qb": "Patrick Mahomes",
@@ -1859,152 +927,21 @@
     "away": false
    },
    "market": {
-    "home_line": 0.0,
-    "total": 48.5,
-    "ml_home": -110.0,
-    "ml_away": -108.0,
-    "source": "5 sportsbooks (median)"
+    "home_line": null,
+    "total": null,
+    "ml_home": null,
+    "ml_away": null,
+    "source": "nflverse consensus"
    },
    "model": {
-    "home_pts": 24.4,
-    "away_pts": 23.7,
-    "margin": 0.7,
-    "total": 48.1,
-    "p_home": 0.522
+    "home_pts": 23.0,
+    "away_pts": 24.5,
+    "margin": -1.6,
+    "total": 47.5,
+    "p_home": 0.453
    },
-   "leans": {
-    "spread": {
-     "side": "home",
-     "line": 0.0,
-     "edge": 0.72,
-     "p": 0.522,
-     "conf": "Pass"
-    },
-    "total": {
-     "side": "under",
-     "line": 48.5,
-     "edge": 0.37,
-     "p": 0.512,
-     "conf": "Pass"
-    },
-    "ml": {
-     "side": "home",
-     "price": -110.0,
-     "p": 0.522,
-     "market_p": 0.502,
-     "diff": 0.019,
-     "ev": -0.004,
-     "conf": "Pass"
-    }
-   },
-   "books": {
-    "by_book": {
-     "DraftKings": {
-      "ml": {
-       "home": -108,
-       "away": -110
-      },
-      "spread": {
-       "home": 1.5,
-       "home_price": -123,
-       "away_price": 103
-      },
-      "total": {
-       "line": 48.5,
-       "over": -106,
-       "under": -113
-      }
-     },
-     "BetUS": {
-      "spread": {
-       "home": 0.0,
-       "home_price": -110,
-       "away_price": -110
-      }
-     },
-     "FanDuel": {
-      "ml": {
-       "home": -112,
-       "away": -106
-      },
-      "spread": {
-       "home": -1.5,
-       "home_price": 100,
-       "away_price": -120
-      },
-      "total": {
-       "line": 49.5,
-       "over": -110,
-       "under": -110
-      }
-     },
-     "LowVig.ag": {
-      "spread": {
-       "home": 0.0,
-       "home_price": -105,
-       "away_price": -105
-      },
-      "total": {
-       "line": 48.5,
-       "over": -107,
-       "under": -107
-      }
-     },
-     "BetOnline.ag": {
-      "spread": {
-       "home": 0.0,
-       "home_price": -110,
-       "away_price": -110
-      },
-      "total": {
-       "line": 48.5,
-       "over": -110,
-       "under": -110
-      }
-     }
-    },
-    "spread": {
-     "home_line": 0.0,
-     "fair_home": 0.5,
-     "best_home": {
-      "book": "DraftKings",
-      "line": 1.5,
-      "price": -123
-     },
-     "best_away": {
-      "book": "FanDuel",
-      "line": 1.5,
-      "price": -120
-     }
-    },
-    "total": {
-     "line": 48.5,
-     "fair_over": 0.5,
-     "best_over": {
-      "book": "DraftKings",
-      "line": 48.5,
-      "price": -106
-     },
-     "best_under": {
-      "book": "FanDuel",
-      "line": 49.5,
-      "price": -110
-     }
-    },
-    "ml": {
-     "fair_home": 0.5021960644489397,
-     "home": -110,
-     "away": -108,
-     "best_home": {
-      "book": "DraftKings",
-      "price": -108
-     },
-     "best_away": {
-      "book": "FanDuel",
-      "price": -106
-     }
-    }
-   },
+   "leans": {},
+   "books": {},
    "value": [],
    "context": {
     "rest": {
@@ -2016,24 +953,15 @@
     "temp": null,
     "div_game": false,
     "net_epa": {
-     "home": 0.076,
+     "home": 0.035,
      "away": 0.166
     },
     "qb_epa": {
-     "home": 0.117,
+     "home": 0.097,
      "away": 0.085
     },
     "form": {
      "home": [
-      {
-       "opp": "TEN",
-       "home": true,
-       "pf": 43,
-       "pa": 36,
-       "res": "W",
-       "ats": "L",
-       "ou": "O"
-      },
       {
        "opp": "ATL",
        "home": false,
@@ -2068,6 +996,15 @@
        "pa": 9,
        "res": "W",
        "ats": "W",
+       "ou": "U"
+      },
+      {
+       "opp": "CLE",
+       "home": false,
+       "pf": 10,
+       "pa": 27,
+       "res": "L",
+       "ats": "L",
        "ou": "U"
       }
      ],
@@ -2132,182 +1069,30 @@
    "gametime": "13:00",
    "home": "CAR",
    "away": "NO",
-   "kickoff": "2026-12-13T18:00:00Z",
+   "kickoff": null,
    "stadium": "Bank of America Stadium",
    "home_qb": "Bryce Young",
    "away_qb": "Spencer Rattler",
    "qb_change": {
     "home": false,
-    "away": true
+    "away": false
    },
    "market": {
-    "home_line": -6.5,
-    "total": 44.5,
-    "ml_home": -286.0,
-    "ml_away": 230.0,
-    "source": "6 sportsbooks (median)"
+    "home_line": null,
+    "total": null,
+    "ml_home": null,
+    "ml_away": null,
+    "source": "nflverse consensus"
    },
    "model": {
-    "home_pts": 25.2,
-    "away_pts": 19.2,
-    "margin": 6.1,
-    "total": 44.4,
-    "p_home": 0.677
+    "home_pts": 25.4,
+    "away_pts": 19.4,
+    "margin": 6.0,
+    "total": 44.8,
+    "p_home": 0.675
    },
-   "leans": {
-    "spread": {
-     "side": "away",
-     "line": 6.5,
-     "edge": 0.44,
-     "p": 0.513,
-     "conf": "Pass"
-    },
-    "total": {
-     "side": "under",
-     "line": 44.5,
-     "edge": 0.11,
-     "p": 0.503,
-     "conf": "Pass"
-    },
-    "ml": {
-     "side": "away",
-     "price": 230.0,
-     "p": 0.323,
-     "market_p": 0.29,
-     "diff": 0.033,
-     "ev": 0.066,
-     "conf": "Low"
-    }
-   },
-   "books": {
-    "by_book": {
-     "DraftKings": {
-      "ml": {
-       "home": -293,
-       "away": 239
-      },
-      "spread": {
-       "home": -6.5,
-       "home_price": -115,
-       "away_price": -104
-      },
-      "total": {
-       "line": 44.5,
-       "over": -104,
-       "under": -115
-      }
-     },
-     "BetUS": {
-      "spread": {
-       "home": -6.5,
-       "home_price": -115,
-       "away_price": -105
-      },
-      "total": {
-       "line": 44.5,
-       "over": -110,
-       "under": -110
-      }
-     },
-     "FanDuel": {
-      "ml": {
-       "home": -280,
-       "away": 230
-      },
-      "spread": {
-       "home": -6.5,
-       "home_price": -105,
-       "away_price": -115
-      },
-      "total": {
-       "line": 45.5,
-       "over": -105,
-       "under": -115
-      }
-     },
-     "LowVig.ag": {
-      "spread": {
-       "home": -6.5,
-       "home_price": -110,
-       "away_price": 100
-      },
-      "total": {
-       "line": 45.0,
-       "over": -107,
-       "under": -107
-      }
-     },
-     "BetOnline.ag": {
-      "spread": {
-       "home": -6.5,
-       "home_price": -115,
-       "away_price": -105
-      },
-      "total": {
-       "line": 45.0,
-       "over": -110,
-       "under": -110
-      }
-     },
-     "BetRivers": {
-      "ml": {
-       "home": -286,
-       "away": 225
-      },
-      "spread": {
-       "home": -6.5,
-       "home_price": -109,
-       "away_price": -112
-      },
-      "total": {
-       "line": 44.5,
-       "over": -115,
-       "under": -106
-      }
-     }
-    },
-    "spread": {
-     "home_line": -6.5,
-     "fair_home": 0.5108342361863488,
-     "best_home": {
-      "book": "FanDuel",
-      "line": -6.5,
-      "price": -105
-     },
-     "best_away": {
-      "book": "LowVig.ag",
-      "line": 6.5,
-      "price": 100
-     }
-    },
-    "total": {
-     "line": 44.5,
-     "fair_over": 0.5,
-     "best_over": {
-      "book": "DraftKings",
-      "line": 44.5,
-      "price": -104
-     },
-     "best_under": {
-      "book": "FanDuel",
-      "line": 45.5,
-      "price": -115
-     }
-    },
-    "ml": {
-     "fair_home": 0.7085889570552146,
-     "home": -286,
-     "away": 230,
-     "best_home": {
-      "book": "FanDuel",
-      "price": -280
-     },
-     "best_away": {
-      "book": "DraftKings",
-      "price": 239
-     }
-    }
-   },
+   "leans": {},
+   "books": {},
    "value": [],
    "context": {
     "rest": {
@@ -2320,11 +1105,11 @@
     "div_game": true,
     "net_epa": {
      "home": 0.012,
-     "away": -0.056
+     "away": -0.059
     },
     "qb_epa": {
      "home": -0.008,
-     "away": -0.111
+     "away": -0.105
     },
     "form": {
      "home": [
@@ -2376,15 +1161,6 @@
      ],
      "away": [
       {
-       "opp": "PIT",
-       "home": true,
-       "pf": 10,
-       "pa": 16,
-       "res": "L",
-       "ats": "L",
-       "ou": "U"
-      },
-      {
        "opp": "CLE",
        "home": true,
        "pf": 23,
@@ -2419,6 +1195,15 @@
        "res": "L",
        "ats": "L",
        "ou": "U"
+      },
+      {
+       "opp": "GB",
+       "home": true,
+       "pf": 20,
+       "pa": 33,
+       "res": "L",
+       "ats": "L",
+       "ou": "O"
       }
      ]
     },
@@ -2435,7 +1220,7 @@
    "gametime": "13:00",
    "home": "BAL",
    "away": "TB",
-   "kickoff": "2026-12-13T18:00:00Z",
+   "kickoff": null,
    "stadium": "M&T Bank Stadium",
    "home_qb": "Jacoby Brissett",
    "away_qb": "Baker Mayfield",
@@ -2444,173 +1229,21 @@
     "away": false
    },
    "market": {
-    "home_line": -2.5,
-    "total": 44.0,
-    "ml_home": -138.0,
-    "ml_away": 115.0,
-    "source": "6 sportsbooks (median)"
+    "home_line": null,
+    "total": null,
+    "ml_home": null,
+    "ml_away": null,
+    "source": "nflverse consensus"
    },
    "model": {
-    "home_pts": 22.7,
+    "home_pts": 22.6,
     "away_pts": 20.8,
-    "margin": 1.8,
-    "total": 43.5,
-    "p_home": 0.555
+    "margin": 1.7,
+    "total": 43.4,
+    "p_home": 0.552
    },
-   "leans": {
-    "spread": {
-     "side": "away",
-     "line": 2.5,
-     "edge": 0.69,
-     "p": 0.521,
-     "conf": "Pass"
-    },
-    "total": {
-     "side": "under",
-     "line": 44.0,
-     "edge": 0.49,
-     "p": 0.515,
-     "conf": "Pass"
-    },
-    "ml": {
-     "side": "away",
-     "price": 115.0,
-     "p": 0.445,
-     "market_p": 0.445,
-     "diff": 0.0,
-     "ev": -0.042,
-     "conf": "Pass"
-    }
-   },
-   "books": {
-    "by_book": {
-     "DraftKings": {
-      "ml": {
-       "home": -128,
-       "away": 109
-      },
-      "spread": {
-       "home": -1.5,
-       "home_price": -114,
-       "away_price": -105
-      },
-      "total": {
-       "line": 43.5,
-       "over": -115,
-       "under": -104
-      }
-     },
-     "BetUS": {
-      "spread": {
-       "home": -2.5,
-       "home_price": -110,
-       "away_price": -110
-      },
-      "total": {
-       "line": 44.0,
-       "over": -110,
-       "under": -110
-      }
-     },
-     "FanDuel": {
-      "ml": {
-       "home": -138,
-       "away": 118
-      },
-      "spread": {
-       "home": -1.5,
-       "home_price": -120,
-       "away_price": 100
-      },
-      "total": {
-       "line": 44.5,
-       "over": -105,
-       "under": -115
-      }
-     },
-     "LowVig.ag": {
-      "spread": {
-       "home": -2.5,
-       "home_price": -105,
-       "away_price": -105
-      },
-      "total": {
-       "line": 44.0,
-       "over": -113,
-       "under": -102
-      }
-     },
-     "BetOnline.ag": {
-      "spread": {
-       "home": -2.5,
-       "home_price": -110,
-       "away_price": -110
-      },
-      "total": {
-       "line": 44.0,
-       "over": -115,
-       "under": -105
-      }
-     },
-     "BetRivers": {
-      "ml": {
-       "home": -139,
-       "away": 115
-      },
-      "spread": {
-       "home": -2.0,
-       "home_price": -109,
-       "away_price": -112
-      },
-      "total": {
-       "line": 43.5,
-       "over": -115,
-       "under": -106
-      }
-     }
-    },
-    "spread": {
-     "home_line": -2.5,
-     "fair_home": 0.5,
-     "best_home": {
-      "book": "DraftKings",
-      "line": -1.5,
-      "price": -114
-     },
-     "best_away": {
-      "book": "LowVig.ag",
-      "line": 2.5,
-      "price": -105
-     }
-    },
-    "total": {
-     "line": 44.0,
-     "fair_over": 0.5108342361863488,
-     "best_over": {
-      "book": "DraftKings",
-      "line": 43.5,
-      "price": -115
-     },
-     "best_under": {
-      "book": "FanDuel",
-      "line": 44.5,
-      "price": -115
-     }
-    },
-    "ml": {
-     "fair_home": 0.5556381890861765,
-     "home": -138,
-     "away": 115,
-     "best_home": {
-      "book": "DraftKings",
-      "price": -128
-     },
-     "best_away": {
-      "book": "FanDuel",
-      "price": 118
-     }
-    }
-   },
+   "leans": {},
+   "books": {},
    "value": [],
    "context": {
     "rest": {
@@ -2623,11 +1256,11 @@
     "div_game": false,
     "net_epa": {
      "home": -0.037,
-     "away": -0.014
+     "away": -0.012
     },
     "qb_epa": {
      "home": -0.045,
-     "away": -0.051
+     "away": -0.039
     },
     "form": {
      "home": [
@@ -2679,15 +1312,6 @@
      ],
      "away": [
       {
-       "opp": "CAR",
-       "home": false,
-       "pf": 43,
-       "pa": 13,
-       "res": "W",
-       "ats": "W",
-       "ou": "O"
-      },
-      {
        "opp": "ATL",
        "home": true,
        "pf": 16,
@@ -2722,6 +1346,15 @@
        "res": "L",
        "ats": "L",
        "ou": "O"
+      },
+      {
+       "opp": "LAC",
+       "home": true,
+       "pf": 20,
+       "pa": 12,
+       "res": "W",
+       "ats": "W",
+       "ou": "U"
       }
      ]
     },
@@ -2738,7 +1371,7 @@
    "gametime": "13:00",
    "home": "DET",
    "away": "TEN",
-   "kickoff": "2026-12-13T18:00:00Z",
+   "kickoff": null,
    "stadium": "Ford Field",
    "home_qb": "Jared Goff",
    "away_qb": "Cam Ward",
@@ -2747,173 +1380,21 @@
     "away": false
    },
    "market": {
-    "home_line": -12.5,
-    "total": 55.0,
-    "ml_home": -910.0,
-    "ml_away": 600.0,
-    "source": "6 sportsbooks (median)"
+    "home_line": null,
+    "total": null,
+    "ml_home": null,
+    "ml_away": null,
+    "source": "nflverse consensus"
    },
    "model": {
-    "home_pts": 32.7,
-    "away_pts": 19.4,
-    "margin": 13.3,
-    "total": 52.1,
-    "p_home": 0.843
+    "home_pts": 31.5,
+    "away_pts": 19.9,
+    "margin": 11.5,
+    "total": 51.4,
+    "p_home": 0.809
    },
-   "leans": {
-    "spread": {
-     "side": "home",
-     "line": -12.5,
-     "edge": 0.78,
-     "p": 0.524,
-     "conf": "Pass"
-    },
-    "total": {
-     "side": "under",
-     "line": 55.0,
-     "edge": 2.87,
-     "p": 0.589,
-     "conf": "Low"
-    },
-    "ml": {
-     "side": "away",
-     "price": 600.0,
-     "p": 0.157,
-     "market_p": 0.137,
-     "diff": 0.02,
-     "ev": 0.1,
-     "conf": "Pass"
-    }
-   },
-   "books": {
-    "by_book": {
-     "DraftKings": {
-      "ml": {
-       "home": -820,
-       "away": 571
-      },
-      "spread": {
-       "home": -12.5,
-       "home_price": -109,
-       "away_price": -110
-      },
-      "total": {
-       "line": 55.5,
-       "over": -110,
-       "under": -110
-      }
-     },
-     "FanDuel": {
-      "ml": {
-       "home": -950,
-       "away": 640
-      },
-      "spread": {
-       "home": -11.5,
-       "home_price": -115,
-       "away_price": -105
-      },
-      "total": {
-       "line": 55.5,
-       "over": -110,
-       "under": -110
-      }
-     },
-     "BetUS": {
-      "spread": {
-       "home": -12.5,
-       "home_price": -110,
-       "away_price": -110
-      },
-      "total": {
-       "line": 55.0,
-       "over": -110,
-       "under": -110
-      }
-     },
-     "LowVig.ag": {
-      "spread": {
-       "home": -12.5,
-       "home_price": -105,
-       "away_price": -105
-      },
-      "total": {
-       "line": 55.0,
-       "over": -113,
-       "under": -102
-      }
-     },
-     "BetOnline.ag": {
-      "spread": {
-       "home": -12.5,
-       "home_price": -110,
-       "away_price": -110
-      },
-      "total": {
-       "line": 55.0,
-       "over": -115,
-       "under": -105
-      }
-     },
-     "BetRivers": {
-      "ml": {
-       "home": -910,
-       "away": 600
-      },
-      "spread": {
-       "home": -11.5,
-       "home_price": -108,
-       "away_price": -113
-      },
-      "total": {
-       "line": 54.5,
-       "over": -110,
-       "under": -110
-      }
-     }
-    },
-    "spread": {
-     "home_line": -12.5,
-     "fair_home": 0.5,
-     "best_home": {
-      "book": "BetRivers",
-      "line": -11.5,
-      "price": -108
-     },
-     "best_away": {
-      "book": "LowVig.ag",
-      "line": 12.5,
-      "price": -105
-     }
-    },
-    "total": {
-     "line": 55.0,
-     "fair_over": 0.5108342361863488,
-     "best_over": {
-      "book": "BetRivers",
-      "line": 54.5,
-      "price": -110
-     },
-     "best_under": {
-      "book": "DraftKings",
-      "line": 55.5,
-      "price": -110
-     }
-    },
-    "ml": {
-     "fair_home": 0.8631436314363143,
-     "home": -910,
-     "away": 600,
-     "best_home": {
-      "book": "DraftKings",
-      "price": -820
-     },
-     "best_away": {
-      "book": "FanDuel",
-      "price": 640
-     }
-    }
-   },
+   "leans": {},
+   "books": {},
    "value": [],
    "context": {
     "rest": {
@@ -2925,24 +1406,15 @@
     "temp": null,
     "div_game": false,
     "net_epa": {
-     "home": 0.09,
-     "away": -0.141
+     "home": 0.093,
+     "away": -0.113
     },
     "qb_epa": {
-     "home": 0.096,
-     "away": -0.085
+     "home": 0.097,
+     "away": -0.065
     },
     "form": {
      "home": [
-      {
-       "opp": "MIN",
-       "home": true,
-       "pf": 19,
-       "pa": 15,
-       "res": "W",
-       "ats": "W",
-       "ou": "U"
-      },
       {
        "opp": "MIA",
        "home": false,
@@ -2978,18 +1450,18 @@
        "res": "L",
        "ats": "L",
        "ou": "O"
+      },
+      {
+       "opp": "ATL",
+       "home": false,
+       "pf": 20,
+       "pa": 12,
+       "res": "W",
+       "ats": "W",
+       "ou": "U"
       }
      ],
      "away": [
-      {
-       "opp": "CLE",
-       "home": true,
-       "pf": 24,
-       "pa": 27,
-       "res": "L",
-       "ats": "L",
-       "ou": "O"
-      },
       {
        "opp": "CIN",
        "home": false,
@@ -3025,6 +1497,15 @@
        "res": "L",
        "ats": "L",
        "ou": "O"
+      },
+      {
+       "opp": "WAS",
+       "home": true,
+       "pf": 27,
+       "pa": 20,
+       "res": "W",
+       "ats": "W",
+       "ou": "O"
       }
      ]
     },
@@ -3041,182 +1522,30 @@
    "gametime": "16:05",
    "home": "LV",
    "away": "LAC",
-   "kickoff": "2026-12-13T21:05:00Z",
+   "kickoff": null,
    "stadium": "Allegiant Stadium",
    "home_qb": "Fernando Mendoza",
-   "away_qb": "DJ Uiagalelei",
+   "away_qb": "Justin Herbert",
    "qb_change": {
     "home": false,
     "away": false
    },
    "market": {
-    "home_line": -3.5,
-    "total": 43.5,
-    "ml_home": -176.0,
-    "ml_away": 148.0,
-    "source": "6 sportsbooks (median)"
+    "home_line": null,
+    "total": null,
+    "ml_home": null,
+    "ml_away": null,
+    "source": "nflverse consensus"
    },
    "model": {
-    "home_pts": 26.7,
-    "away_pts": 19.7,
-    "margin": 7.0,
-    "total": 46.4,
-    "p_home": 0.703
+    "home_pts": 26.5,
+    "away_pts": 19.6,
+    "margin": 6.9,
+    "total": 46.1,
+    "p_home": 0.7
    },
-   "leans": {
-    "spread": {
-     "side": "home",
-     "line": -3.5,
-     "edge": 3.53,
-     "p": 0.606,
-     "conf": "Medium"
-    },
-    "total": {
-     "side": "over",
-     "line": 43.5,
-     "edge": 2.93,
-     "p": 0.59,
-     "conf": "Low"
-    },
-    "ml": {
-     "side": "home",
-     "price": -176.0,
-     "p": 0.703,
-     "market_p": 0.613,
-     "diff": 0.09,
-     "ev": 0.102,
-     "conf": "High"
-    }
-   },
-   "books": {
-    "by_book": {
-     "DraftKings": {
-      "ml": {
-       "home": -167,
-       "away": 141
-      },
-      "spread": {
-       "home": -3.0,
-       "home_price": -115,
-       "away_price": -104
-      },
-      "total": {
-       "line": 42.5,
-       "over": -119,
-       "under": -101
-      }
-     },
-     "BetUS": {
-      "spread": {
-       "home": -3.5,
-       "home_price": -105,
-       "away_price": -115
-      },
-      "total": {
-       "line": 43.5,
-       "over": -110,
-       "under": -110
-      }
-     },
-     "FanDuel": {
-      "ml": {
-       "home": -176,
-       "away": 148
-      },
-      "spread": {
-       "home": -3.5,
-       "home_price": 100,
-       "away_price": -120
-      },
-      "total": {
-       "line": 43.5,
-       "over": -110,
-       "under": -110
-      }
-     },
-     "LowVig.ag": {
-      "spread": {
-       "home": -3.5,
-       "home_price": 100,
-       "away_price": -110
-      },
-      "total": {
-       "line": 43.0,
-       "over": -113,
-       "under": -102
-      }
-     },
-     "BetOnline.ag": {
-      "spread": {
-       "home": -3.5,
-       "home_price": -105,
-       "away_price": -115
-      },
-      "total": {
-       "line": 43.0,
-       "over": -115,
-       "under": -105
-      }
-     },
-     "BetRivers": {
-      "ml": {
-       "home": -190,
-       "away": 155
-      },
-      "spread": {
-       "home": -3.5,
-       "home_price": -103,
-       "away_price": -120
-      },
-      "total": {
-       "line": 43.5,
-       "over": -108,
-       "under": -113
-      }
-     }
-    },
-    "spread": {
-     "home_line": -3.5,
-     "fair_home": 0.48837209302325585,
-     "best_home": {
-      "book": "DraftKings",
-      "line": -3.0,
-      "price": -115
-     },
-     "best_away": {
-      "book": "LowVig.ag",
-      "line": 3.5,
-      "price": -110
-     }
-    },
-    "total": {
-     "line": 43.5,
-     "fair_over": 0.5,
-     "best_over": {
-      "book": "DraftKings",
-      "line": 42.5,
-      "price": -119
-     },
-     "best_under": {
-      "book": "BetUS",
-      "line": 43.5,
-      "price": -110
-     }
-    },
-    "ml": {
-     "fair_home": 0.6126207051426006,
-     "home": -176,
-     "away": 148,
-     "best_home": {
-      "book": "DraftKings",
-      "price": -167
-     },
-     "best_away": {
-      "book": "BetRivers",
-      "price": 155
-     }
-    }
-   },
+   "leans": {},
+   "books": {},
    "value": [],
    "context": {
     "rest": {
@@ -3229,7 +1558,7 @@
     "div_game": true,
     "net_epa": {
      "home": -0.1,
-     "away": -0.141
+     "away": -0.139
     },
     "qb_epa": {
      "home": -0.051,
@@ -3285,15 +1614,6 @@
      ],
      "away": [
       {
-       "opp": "LA",
-       "home": false,
-       "pf": 9,
-       "pa": 24,
-       "res": "L",
-       "ats": "L",
-       "ou": "U"
-      },
-      {
        "opp": "HOU",
        "home": true,
        "pf": 22,
@@ -3328,6 +1648,15 @@
        "res": "L",
        "ats": "L",
        "ou": "O"
+      },
+      {
+       "opp": "TB",
+       "home": false,
+       "pf": 12,
+       "pa": 20,
+       "res": "L",
+       "ats": "L",
+       "ou": "U"
       }
      ]
     },
@@ -3349,48 +1678,24 @@
    "home_qb": "Brock Purdy",
    "away_qb": "Matthew Stafford",
    "qb_change": {
-    "home": true,
+    "home": false,
     "away": false
    },
    "market": {
-    "home_line": -3.5,
-    "total": 46.5,
-    "ml_home": -210.0,
-    "ml_away": 176.0,
+    "home_line": null,
+    "total": null,
+    "ml_home": null,
+    "ml_away": null,
     "source": "nflverse consensus"
    },
    "model": {
-    "home_pts": 25.3,
-    "away_pts": 23.2,
-    "margin": 2.1,
-    "total": 48.6,
-    "p_home": 0.563
+    "home_pts": 26.2,
+    "away_pts": 22.8,
+    "margin": 3.4,
+    "total": 49.0,
+    "p_home": 0.603
    },
-   "leans": {
-    "spread": {
-     "side": "away",
-     "line": 3.5,
-     "edge": 1.4,
-     "p": 0.542,
-     "conf": "Pass"
-    },
-    "total": {
-     "side": "over",
-     "line": 46.5,
-     "edge": 2.08,
-     "p": 0.565,
-     "conf": "Low"
-    },
-    "ml": {
-     "side": "away",
-     "price": 176.0,
-     "p": 0.437,
-     "market_p": 0.348,
-     "diff": 0.088,
-     "ev": 0.205,
-     "conf": "High"
-    }
-   },
+   "leans": {},
    "books": {},
    "value": [],
    "context": {
@@ -3403,24 +1708,15 @@
     "temp": null,
     "div_game": true,
     "net_epa": {
-     "home": 0.162,
+     "home": 0.163,
      "away": 0.139
     },
     "qb_epa": {
-     "home": 0.123,
+     "home": 0.137,
      "away": 0.057
     },
     "form": {
      "home": [
-      {
-       "opp": "ATL",
-       "home": false,
-       "pf": 20,
-       "pa": 29,
-       "res": "L",
-       "ats": "L",
-       "ou": "U"
-      },
       {
        "opp": "LV",
        "home": true,
@@ -3456,6 +1752,15 @@
        "res": "W",
        "ats": "W",
        "ou": "U"
+      },
+      {
+       "opp": "NYG",
+       "home": false,
+       "pf": 33,
+       "pa": 23,
+       "res": "W",
+       "ats": "W",
+       "ou": "O"
       }
      ],
      "away": [
@@ -3519,7 +1824,7 @@
    "gametime": "16:25",
    "home": "SEA",
    "away": "NYG",
-   "kickoff": "2026-12-13T21:25:00Z",
+   "kickoff": null,
    "stadium": "Lumen Field",
    "home_qb": "Sam Darnold",
    "away_qb": "J.J. McCarthy",
@@ -3528,184 +1833,22 @@
     "away": false
    },
    "market": {
-    "home_line": -7.0,
-    "total": 41.0,
-    "ml_home": -330.0,
-    "ml_away": 265.0,
-    "source": "6 sportsbooks (median)"
+    "home_line": null,
+    "total": null,
+    "ml_home": null,
+    "ml_away": null,
+    "source": "nflverse consensus"
    },
    "model": {
-    "home_pts": 23.4,
-    "away_pts": 18.7,
+    "home_pts": 23.6,
+    "away_pts": 18.8,
     "margin": 4.8,
-    "total": 42.1,
-    "p_home": 0.641
+    "total": 42.5,
+    "p_home": 0.642
    },
-   "leans": {
-    "spread": {
-     "side": "away",
-     "line": 7.0,
-     "edge": 2.24,
-     "p": 0.567,
-     "conf": "Low"
-    },
-    "total": {
-     "side": "over",
-     "line": 41.0,
-     "edge": 1.08,
-     "p": 0.534,
-     "conf": "Pass"
-    },
-    "ml": {
-     "side": "away",
-     "price": 265.0,
-     "p": 0.359,
-     "market_p": 0.263,
-     "diff": 0.096,
-     "ev": 0.311,
-     "conf": "High"
-    }
-   },
-   "books": {
-    "by_book": {
-     "DraftKings": {
-      "ml": {
-       "home": -322,
-       "away": 260
-      },
-      "spread": {
-       "home": -7.0,
-       "home_price": -111,
-       "away_price": -108
-      },
-      "total": {
-       "line": 41.5,
-       "over": -115,
-       "under": -105
-      }
-     },
-     "FanDuel": {
-      "ml": {
-       "home": -330,
-       "away": 265
-      },
-      "spread": {
-       "home": -7.0,
-       "home_price": -104,
-       "away_price": -116
-      },
-      "total": {
-       "line": 41.5,
-       "over": -105,
-       "under": -115
-      }
-     },
-     "BetUS": {
-      "spread": {
-       "home": -7.0,
-       "home_price": -110,
-       "away_price": -110
-      },
-      "total": {
-       "line": 41.0,
-       "over": -110,
-       "under": -110
-      }
-     },
-     "LowVig.ag": {
-      "spread": {
-       "home": -7.0,
-       "home_price": 110,
-       "away_price": -121
-      },
-      "total": {
-       "line": 41.0,
-       "over": -107,
-       "under": -107
-      }
-     },
-     "BetOnline.ag": {
-      "spread": {
-       "home": -7.0,
-       "home_price": 105,
-       "away_price": -125
-      },
-      "total": {
-       "line": 41.0,
-       "over": -110,
-       "under": -110
-      }
-     },
-     "BetRivers": {
-      "ml": {
-       "home": -360,
-       "away": 275
-      },
-      "spread": {
-       "home": -7.0,
-       "home_price": -112,
-       "away_price": -109
-      },
-      "total": {
-       "line": 41.5,
-       "over": -109,
-       "under": -112
-      }
-     }
-    },
-    "spread": {
-     "home_line": -7.0,
-     "fair_home": 0.4934963579604578,
-     "best_home": {
-      "book": "LowVig.ag",
-      "line": -7.0,
-      "price": 110
-     },
-     "best_away": {
-      "book": "DraftKings",
-      "line": 7.0,
-      "price": -108
-     }
-    },
-    "total": {
-     "line": 41.0,
-     "fair_over": 0.5,
-     "best_over": {
-      "book": "LowVig.ag",
-      "line": 41.0,
-      "price": -107
-     },
-     "best_under": {
-      "book": "DraftKings",
-      "line": 41.5,
-      "price": -105
-     }
-    },
-    "ml": {
-     "fair_home": 0.7369226063016213,
-     "home": -330,
-     "away": 265,
-     "best_home": {
-      "book": "DraftKings",
-      "price": -322
-     },
-     "best_away": {
-      "book": "BetRivers",
-      "price": 275
-     }
-    }
-   },
-   "value": [
-    {
-     "market": "spread",
-     "side": "home",
-     "line": -7.0,
-     "price": 110,
-     "book": "LowVig.ag",
-     "ev": 0.036,
-     "fair_p": 0.493
-    }
-   ],
+   "leans": {},
+   "books": {},
+   "value": [],
    "context": {
     "rest": {
      "home": 6,
@@ -3717,11 +1860,11 @@
     "div_game": false,
     "net_epa": {
      "home": 0.085,
-     "away": -0.005
+     "away": -0.01
     },
     "qb_epa": {
      "home": -0.016,
-     "away": -0.038
+     "away": -0.027
     },
     "form": {
      "home": [
@@ -3773,15 +1916,6 @@
      ],
      "away": [
       {
-       "opp": "HOU",
-       "home": false,
-       "pf": 27,
-       "pa": 21,
-       "res": "W",
-       "ats": "W",
-       "ou": "O"
-      },
-      {
        "opp": "PHI",
        "home": false,
        "pf": 19,
@@ -3816,6 +1950,15 @@
        "res": "W",
        "ats": "L",
        "ou": "O"
+      },
+      {
+       "opp": "SF",
+       "home": true,
+       "pf": 23,
+       "pa": 33,
+       "res": "L",
+       "ats": "L",
+       "ou": "O"
       }
      ]
     },
@@ -3832,7 +1975,7 @@
    "gametime": "20:20",
    "home": "GB",
    "away": "BUF",
-   "kickoff": "2026-12-14T01:20:00Z",
+   "kickoff": null,
    "stadium": "Lambeau Field",
    "home_qb": "Jordan Love",
    "away_qb": "Josh Allen",
@@ -3841,173 +1984,21 @@
     "away": false
    },
    "market": {
-    "home_line": 2.5,
-    "total": 46.0,
-    "ml_home": 132.0,
-    "ml_away": -156.0,
-    "source": "6 sportsbooks (median)"
+    "home_line": null,
+    "total": null,
+    "ml_home": null,
+    "ml_away": null,
+    "source": "nflverse consensus"
    },
    "model": {
-    "home_pts": 21.8,
-    "away_pts": 25.1,
-    "margin": -3.3,
-    "total": 46.9,
-    "p_home": 0.402
+    "home_pts": 22.4,
+    "away_pts": 24.9,
+    "margin": -2.4,
+    "total": 47.3,
+    "p_home": 0.428
    },
-   "leans": {
-    "spread": {
-     "side": "away",
-     "line": -2.5,
-     "edge": 0.76,
-     "p": 0.523,
-     "conf": "Pass"
-    },
-    "total": {
-     "side": "over",
-     "line": 46.0,
-     "edge": 0.86,
-     "p": 0.527,
-     "conf": "Pass"
-    },
-    "ml": {
-     "side": "away",
-     "price": -156.0,
-     "p": 0.598,
-     "market_p": 0.586,
-     "diff": 0.012,
-     "ev": -0.019,
-     "conf": "Pass"
-    }
-   },
-   "books": {
-    "by_book": {
-     "DraftKings": {
-      "ml": {
-       "home": 128,
-       "away": -151
-      },
-      "spread": {
-       "home": 3.0,
-       "home_price": -115,
-       "away_price": -104
-      },
-      "total": {
-       "line": 46.5,
-       "over": -109,
-       "under": -110
-      }
-     },
-     "FanDuel": {
-      "ml": {
-       "home": 132,
-       "away": -156
-      },
-      "spread": {
-       "home": 3.0,
-       "home_price": -115,
-       "away_price": -105
-      },
-      "total": {
-       "line": 46.5,
-       "over": -115,
-       "under": -105
-      }
-     },
-     "BetUS": {
-      "spread": {
-       "home": 2.5,
-       "home_price": 100,
-       "away_price": -120
-      },
-      "total": {
-       "line": 46.0,
-       "over": -110,
-       "under": -110
-      }
-     },
-     "LowVig.ag": {
-      "spread": {
-       "home": 2.5,
-       "home_price": 105,
-       "away_price": -116
-      },
-      "total": {
-       "line": 46.0,
-       "over": -107,
-       "under": -107
-      }
-     },
-     "BetOnline.ag": {
-      "spread": {
-       "home": 2.5,
-       "home_price": 100,
-       "away_price": -120
-      },
-      "total": {
-       "line": 46.0,
-       "over": -110,
-       "under": -110
-      }
-     },
-     "BetRivers": {
-      "ml": {
-       "home": 133,
-       "away": -162
-      },
-      "spread": {
-       "home": 3.0,
-       "home_price": -110,
-       "away_price": -110
-      },
-      "total": {
-       "line": 46.5,
-       "over": -110,
-       "under": -110
-      }
-     }
-    },
-    "spread": {
-     "home_line": 2.5,
-     "fair_home": 0.4782608695652174,
-     "best_home": {
-      "book": "BetRivers",
-      "line": 3.0,
-      "price": -110
-     },
-     "best_away": {
-      "book": "LowVig.ag",
-      "line": -2.5,
-      "price": -116
-     }
-    },
-    "total": {
-     "line": 46.0,
-     "fair_over": 0.5,
-     "best_over": {
-      "book": "LowVig.ag",
-      "line": 46.0,
-      "price": -107
-     },
-     "best_under": {
-      "book": "FanDuel",
-      "line": 46.5,
-      "price": -105
-     }
-    },
-    "ml": {
-     "fair_home": 0.4142931123770068,
-     "home": 132,
-     "away": -156,
-     "best_home": {
-      "book": "BetRivers",
-      "price": 133
-     },
-     "best_away": {
-      "book": "DraftKings",
-      "price": -151
-     }
-    }
-   },
+   "leans": {},
+   "books": {},
    "value": [],
    "context": {
     "rest": {
@@ -4019,24 +2010,15 @@
     "temp": null,
     "div_game": false,
     "net_epa": {
-     "home": 0.02,
+     "home": 0.024,
      "away": 0.157
     },
     "qb_epa": {
-     "home": 0.062,
+     "home": 0.069,
      "away": 0.036
     },
     "form": {
      "home": [
-      {
-       "opp": "DET",
-       "home": false,
-       "pf": 17,
-       "pa": 20,
-       "res": "L",
-       "ats": "W",
-       "ou": "U"
-      },
       {
        "opp": "CAR",
        "home": true,
@@ -4072,6 +2054,15 @@
        "res": "L",
        "ats": "L",
        "ou": "U"
+      },
+      {
+       "opp": "NO",
+       "home": false,
+       "pf": 33,
+       "pa": 20,
+       "res": "W",
+       "ats": "W",
+       "ou": "O"
       }
      ],
      "away": [
@@ -4135,7 +2126,7 @@
    "gametime": "20:15",
    "home": "JAX",
    "away": "PIT",
-   "kickoff": "2026-12-15T01:15:00Z",
+   "kickoff": null,
    "stadium": "EverBank Stadium",
    "home_qb": "Trevor Lawrence",
    "away_qb": "Mason Rudolph",
@@ -4144,173 +2135,21 @@
     "away": false
    },
    "market": {
-    "home_line": -6.5,
-    "total": 42.0,
-    "ml_home": -305.0,
-    "ml_away": 240.0,
-    "source": "6 sportsbooks (median)"
+    "home_line": null,
+    "total": null,
+    "ml_home": null,
+    "ml_away": null,
+    "source": "nflverse consensus"
    },
    "model": {
-    "home_pts": 26.2,
-    "away_pts": 18.9,
-    "margin": 7.2,
-    "total": 45.1,
-    "p_home": 0.708
+    "home_pts": 24.6,
+    "away_pts": 19.4,
+    "margin": 5.1,
+    "total": 44.0,
+    "p_home": 0.651
    },
-   "leans": {
-    "spread": {
-     "side": "home",
-     "line": -6.5,
-     "edge": 0.75,
-     "p": 0.523,
-     "conf": "Pass"
-    },
-    "total": {
-     "side": "over",
-     "line": 42.0,
-     "edge": 3.14,
-     "p": 0.597,
-     "conf": "Low"
-    },
-    "ml": {
-     "side": "away",
-     "price": 240.0,
-     "p": 0.292,
-     "market_p": 0.281,
-     "diff": 0.011,
-     "ev": -0.009,
-     "conf": "Pass"
-    }
-   },
-   "books": {
-    "by_book": {
-     "DraftKings": {
-      "ml": {
-       "home": -321,
-       "away": 260
-      },
-      "spread": {
-       "home": -7.0,
-       "home_price": -112,
-       "away_price": -107
-      },
-      "total": {
-       "line": 42.5,
-       "over": -110,
-       "under": -110
-      }
-     },
-     "BetUS": {
-      "spread": {
-       "home": -7.0,
-       "home_price": -105,
-       "away_price": -115
-      },
-      "total": {
-       "line": 42.0,
-       "over": -110,
-       "under": -110
-      }
-     },
-     "FanDuel": {
-      "ml": {
-       "home": -295,
-       "away": 240
-      },
-      "spread": {
-       "home": -6.5,
-       "home_price": -110,
-       "away_price": -110
-      },
-      "total": {
-       "line": 42.5,
-       "over": -105,
-       "under": -115
-      }
-     },
-     "LowVig.ag": {
-      "spread": {
-       "home": -6.5,
-       "home_price": -105,
-       "away_price": -105
-      },
-      "total": {
-       "line": 42.0,
-       "over": -107,
-       "under": -107
-      }
-     },
-     "BetOnline.ag": {
-      "spread": {
-       "home": -6.5,
-       "home_price": -110,
-       "away_price": -110
-      },
-      "total": {
-       "line": 42.0,
-       "over": -110,
-       "under": -110
-      }
-     },
-     "BetRivers": {
-      "ml": {
-       "home": -305,
-       "away": 240
-      },
-      "spread": {
-       "home": -6.5,
-       "home_price": -115,
-       "away_price": -106
-      },
-      "total": {
-       "line": 42.5,
-       "over": -109,
-       "under": -112
-      }
-     }
-    },
-    "spread": {
-     "home_line": -6.5,
-     "fair_home": 0.5,
-     "best_home": {
-      "book": "LowVig.ag",
-      "line": -6.5,
-      "price": -105
-     },
-     "best_away": {
-      "book": "DraftKings",
-      "line": 7.0,
-      "price": -107
-     }
-    },
-    "total": {
-     "line": 42.0,
-     "fair_over": 0.5,
-     "best_over": {
-      "book": "LowVig.ag",
-      "line": 42.0,
-      "price": -107
-     },
-     "best_under": {
-      "book": "DraftKings",
-      "line": 42.5,
-      "price": -110
-     }
-    },
-    "ml": {
-     "fair_home": 0.7191400832177531,
-     "home": -305,
-     "away": 240,
-     "best_home": {
-      "book": "FanDuel",
-      "price": -295
-     },
-     "best_away": {
-      "book": "DraftKings",
-      "price": 260
-     }
-    }
-   },
+   "leans": {},
+   "books": {},
    "value": [],
    "context": {
     "rest": {
@@ -4322,24 +2161,15 @@
     "temp": null,
     "div_game": false,
     "net_epa": {
-     "home": 0.13,
+     "home": 0.09,
      "away": 0.011
     },
     "qb_epa": {
-     "home": 0.076,
+     "home": 0.042,
      "away": -0.036
     },
     "form": {
      "home": [
-      {
-       "opp": "IND",
-       "home": true,
-       "pf": 42,
-       "pa": 7,
-       "res": "W",
-       "ats": "W",
-       "ou": "O"
-      },
       {
        "opp": "BAL",
        "home": false,
@@ -4375,6 +2205,15 @@
        "res": "W",
        "ats": "W",
        "ou": "O"
+      },
+      {
+       "opp": "CHI",
+       "home": false,
+       "pf": 9,
+       "pa": 27,
+       "res": "L",
+       "ats": "L",
+       "ou": "U"
       }
      ],
      "away": [
@@ -12653,13 +10492,13 @@
   },
   {
    "team": "SF",
-   "off_epa": 0.145,
-   "def_epa": -0.017,
-   "net": 0.162,
-   "pts_for": 28.8,
-   "pts_against": 21.6,
+   "off_epa": 0.157,
+   "def_epa": -0.006,
+   "net": 0.163,
+   "pts_for": 29.1,
+   "pts_against": 21.7,
    "qb": "Brock Purdy",
-   "qb_epa": 0.123
+   "qb_epa": 0.137
   },
   {
    "team": "BUF",
@@ -12676,30 +10515,40 @@
    "off_epa": 0.045,
    "def_epa": -0.095,
    "net": 0.139,
-   "pts_for": 23.8,
+   "pts_for": 23.7,
    "pts_against": 18.6,
    "qb": "Matthew Stafford",
    "qb_epa": 0.057
   },
   {
-   "team": "JAX",
-   "off_epa": 0.075,
-   "def_epa": -0.055,
-   "net": 0.13,
-   "pts_for": 28.0,
+   "team": "CHI",
+   "off_epa": 0.039,
+   "def_epa": -0.056,
+   "net": 0.095,
+   "pts_for": 27.5,
    "pts_against": 20.1,
-   "qb": "Trevor Lawrence",
-   "qb_epa": 0.076
+   "qb": "Caleb Williams",
+   "qb_epa": 0.033
   },
   {
    "team": "DET",
-   "off_epa": 0.114,
-   "def_epa": 0.024,
-   "net": 0.09,
-   "pts_for": 28.3,
-   "pts_against": 22.9,
+   "off_epa": 0.093,
+   "def_epa": -0.0,
+   "net": 0.093,
+   "pts_for": 27.0,
+   "pts_against": 22.0,
    "qb": "Jared Goff",
-   "qb_epa": 0.096
+   "qb_epa": 0.097
+  },
+  {
+   "team": "JAX",
+   "off_epa": 0.04,
+   "def_epa": -0.05,
+   "net": 0.09,
+   "pts_for": 25.9,
+   "pts_against": 20.4,
+   "qb": "Trevor Lawrence",
+   "qb_epa": 0.042
   },
   {
    "team": "SEA",
@@ -12712,26 +10561,6 @@
    "qb_epa": -0.016
   },
   {
-   "team": "CIN",
-   "off_epa": 0.105,
-   "def_epa": 0.029,
-   "net": 0.076,
-   "pts_for": 27.4,
-   "pts_against": 21.8,
-   "qb": "Joe Burrow",
-   "qb_epa": 0.117
-  },
-  {
-   "team": "CHI",
-   "off_epa": 0.036,
-   "def_epa": -0.024,
-   "net": 0.06,
-   "pts_for": 27.4,
-   "pts_against": 22.0,
-   "qb": "Caleb Williams",
-   "qb_epa": 0.03
-  },
-  {
    "team": "HOU",
    "off_epa": 0.025,
    "def_epa": -0.017,
@@ -12742,21 +10571,31 @@
    "qb_epa": 0.043
   },
   {
+   "team": "CIN",
+   "off_epa": 0.076,
+   "def_epa": 0.041,
+   "net": 0.035,
+   "pts_for": 25.6,
+   "pts_against": 22.9,
+   "qb": "Joe Burrow",
+   "qb_epa": 0.097
+  },
+  {
    "team": "GB",
-   "off_epa": 0.006,
-   "def_epa": -0.013,
-   "net": 0.02,
-   "pts_for": 22.6,
+   "off_epa": 0.013,
+   "def_epa": -0.01,
+   "net": 0.024,
+   "pts_for": 23.8,
    "pts_against": 23.0,
    "qb": "Jordan Love",
-   "qb_epa": 0.062
+   "qb_epa": 0.069
   },
   {
    "team": "NE",
    "off_epa": 0.029,
    "def_epa": 0.011,
    "net": 0.018,
-   "pts_for": 24.3,
+   "pts_for": 24.2,
    "pts_against": 23.5,
    "qb": "Tommy DeVito",
    "qb_epa": -0.08
@@ -12767,7 +10606,7 @@
    "def_epa": 0.032,
    "net": 0.012,
    "pts_for": 25.5,
-   "pts_against": 25.6,
+   "pts_against": 25.5,
    "qb": "Bryce Young",
    "qb_epa": -0.008
   },
@@ -12792,34 +10631,34 @@
    "qb_epa": -0.015
   },
   {
+   "team": "CLE",
+   "off_epa": -0.046,
+   "def_epa": -0.044,
+   "net": -0.001,
+   "pts_for": 19.4,
+   "pts_against": 19.9,
+   "qb": "Shedeur Sanders",
+   "qb_epa": -0.087
+  },
+  {
    "team": "NYG",
-   "off_epa": -0.007,
-   "def_epa": -0.003,
-   "net": -0.005,
-   "pts_for": 23.3,
-   "pts_against": 23.1,
+   "off_epa": 0.004,
+   "def_epa": 0.014,
+   "net": -0.01,
+   "pts_for": 23.4,
+   "pts_against": 23.5,
    "qb": "J.J. McCarthy",
-   "qb_epa": -0.038
+   "qb_epa": -0.027
   },
   {
    "team": "TB",
-   "off_epa": -0.034,
-   "def_epa": -0.021,
-   "net": -0.014,
-   "pts_for": 21.9,
-   "pts_against": 22.5,
+   "off_epa": -0.025,
+   "def_epa": -0.013,
+   "net": -0.012,
+   "pts_for": 21.4,
+   "pts_against": 21.9,
    "qb": "Baker Mayfield",
-   "qb_epa": -0.051
-  },
-  {
-   "team": "WAS",
-   "off_epa": -0.017,
-   "def_epa": 0.0,
-   "net": -0.018,
-   "pts_for": 22.3,
-   "pts_against": 22.1,
-   "qb": "Jayden Daniels",
-   "qb_epa": -0.024
+   "qb_epa": -0.039
   },
   {
    "team": "MIN",
@@ -12827,7 +10666,7 @@
    "def_epa": -0.074,
    "net": -0.021,
    "pts_for": 18.9,
-   "pts_against": 17.2,
+   "pts_against": 17.1,
    "qb": "Kirk Cousins",
    "qb_epa": 0.013
   },
@@ -12836,50 +10675,50 @@
    "off_epa": -0.023,
    "def_epa": 0.015,
    "net": -0.037,
-   "pts_for": 21.5,
+   "pts_for": 21.4,
    "pts_against": 25.8,
    "qb": "Jacoby Brissett",
    "qb_epa": -0.045
   },
   {
-   "team": "CLE",
-   "off_epa": -0.06,
-   "def_epa": -0.018,
+   "team": "WAS",
+   "off_epa": -0.023,
+   "def_epa": 0.018,
    "net": -0.041,
-   "pts_for": 18.3,
-   "pts_against": 21.6,
-   "qb": "Shedeur Sanders",
-   "qb_epa": -0.107
+   "pts_for": 21.4,
+   "pts_against": 22.8,
+   "qb": "Jayden Daniels",
+   "qb_epa": -0.032
   },
   {
    "team": "NO",
-   "off_epa": -0.053,
-   "def_epa": 0.003,
-   "net": -0.056,
-   "pts_for": 19.7,
-   "pts_against": 22.8,
+   "off_epa": -0.049,
+   "def_epa": 0.01,
+   "net": -0.059,
+   "pts_for": 19.8,
+   "pts_against": 23.9,
    "qb": "Spencer Rattler",
-   "qb_epa": -0.111
+   "qb_epa": -0.105
   },
   {
    "team": "NYJ",
    "off_epa": -0.017,
    "def_epa": 0.061,
    "net": -0.078,
-   "pts_for": 20.4,
+   "pts_for": 20.3,
    "pts_against": 25.3,
    "qb": "Geno Smith",
    "qb_epa": -0.016
   },
   {
    "team": "ATL",
-   "off_epa": -0.052,
-   "def_epa": 0.034,
-   "net": -0.087,
-   "pts_for": 20.3,
-   "pts_against": 25.5,
+   "off_epa": -0.074,
+   "def_epa": 0.015,
+   "net": -0.09,
+   "pts_for": 19.5,
+   "pts_against": 24.3,
    "qb": "Michael Penix Jr.",
-   "qb_epa": -0.071
+   "qb_epa": -0.074
   },
   {
    "team": "PHI",
@@ -12902,6 +10741,16 @@
    "qb_epa": -0.051
   },
   {
+   "team": "TEN",
+   "off_epa": -0.018,
+   "def_epa": 0.095,
+   "net": -0.113,
+   "pts_for": 22.7,
+   "pts_against": 28.2,
+   "qb": "Cam Ward",
+   "qb_epa": -0.065
+  },
+  {
    "team": "MIA",
    "off_epa": -0.093,
    "def_epa": 0.023,
@@ -12916,55 +10765,45 @@
    "off_epa": -0.093,
    "def_epa": 0.035,
    "net": -0.128,
-   "pts_for": 20.8,
+   "pts_for": 20.7,
    "pts_against": 26.9,
    "qb": "Anthony Richardson",
    "qb_epa": -0.077
   },
   {
-   "team": "TEN",
-   "off_epa": -0.037,
-   "def_epa": 0.104,
-   "net": -0.141,
-   "pts_for": 22.0,
-   "pts_against": 29.3,
-   "qb": "Cam Ward",
-   "qb_epa": -0.085
-  },
-  {
    "team": "LAC",
-   "off_epa": -0.1,
-   "def_epa": 0.042,
-   "net": -0.141,
-   "pts_for": 17.8,
-   "pts_against": 26.3,
-   "qb": "DJ Uiagalelei",
+   "off_epa": -0.09,
+   "def_epa": 0.049,
+   "net": -0.139,
+   "pts_for": 17.3,
+   "pts_against": 25.7,
+   "qb": "Justin Herbert",
    "qb_epa": -0.082
   }
  ],
  "notes": [],
  "model": {
   "margin_coef": {
-   "home_field": 1.288,
-   "d_net_epa": 4.225,
-   "d_net_pts": 0.639,
-   "d_off_pass": -0.712,
-   "d_def_pass": 2.036,
-   "d_qb": 14.18,
-   "h_qb_change": -1.021,
-   "a_qb_change": 0.628,
-   "rest_diff": 0.301,
-   "div_game": -0.373
+   "home_field": 1.312,
+   "d_net_epa": 4.401,
+   "d_net_pts": 0.63,
+   "d_off_pass": -0.637,
+   "d_def_pass": 1.865,
+   "d_qb": 14.005,
+   "h_qb_change": -1.082,
+   "a_qb_change": 0.583,
+   "rest_diff": 0.31,
+   "div_game": -0.341
   },
   "total_coef": {
-   "s_off_epa": 7.098,
-   "s_def_epa": 4.373,
-   "s_pts": 0.284,
+   "s_off_epa": 7.086,
+   "s_def_epa": 4.377,
+   "s_pts": 0.282,
    "s_plays": 0.028,
-   "s_qb": 12.527,
-   "indoor": 0.048,
+   "s_qb": 12.555,
+   "indoor": 0.047,
    "wind_x": -0.324,
-   "cold": -0.125
+   "cold": -0.124
   },
   "margin_sd": 13.2
  }
