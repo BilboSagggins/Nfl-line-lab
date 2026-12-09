@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-06T22:08:57.540023+00:00",
- "mode": "sunday",
+ "generated": "2026-12-09T00:37:29.440831+00:00",
+ "mode": "grade",
  "season": 2026,
  "week": 14,
  "credits_remaining": "494",
@@ -21,20 +21,44 @@
     "away": false
    },
    "market": {
-    "home_line": null,
-    "total": null,
-    "ml_home": null,
-    "ml_away": null,
+    "home_line": 4.5,
+    "total": 39.5,
+    "ml_home": 188.0,
+    "ml_away": -226.0,
     "source": "nflverse consensus"
    },
    "model": {
-    "home_pts": 20.8,
-    "away_pts": 20.3,
-    "margin": 0.5,
-    "total": 41.1,
-    "p_home": 0.515
+    "home_pts": 21.3,
+    "away_pts": 21.0,
+    "margin": 0.3,
+    "total": 42.2,
+    "p_home": 0.509
    },
-   "leans": {},
+   "leans": {
+    "spread": {
+     "side": "home",
+     "line": 4.5,
+     "edge": 4.8,
+     "p": 0.642,
+     "conf": "High"
+    },
+    "total": {
+     "side": "over",
+     "line": 39.5,
+     "edge": 2.73,
+     "p": 0.585,
+     "conf": "Low"
+    },
+    "ml": {
+     "side": "home",
+     "price": 188.0,
+     "p": 0.509,
+     "market_p": 0.334,
+     "diff": 0.175,
+     "ev": 0.466,
+     "conf": "High"
+    }
+   },
    "books": {},
    "value": [],
    "context": {
@@ -47,24 +71,15 @@
     "temp": null,
     "div_game": false,
     "net_epa": {
-     "home": 0.018,
-     "away": -0.021
+     "home": 0.033,
+     "away": 0.0
     },
     "qb_epa": {
-     "home": -0.08,
-     "away": 0.013
+     "home": -0.067,
+     "away": 0.028
     },
     "form": {
      "home": [
-      {
-       "opp": "CHI",
-       "home": false,
-       "pf": 24,
-       "pa": 30,
-       "res": "L",
-       "ats": "L",
-       "ou": "O"
-      },
       {
        "opp": "MIA",
        "home": false,
@@ -100,18 +115,18 @@
        "res": "W",
        "ats": "W",
        "ou": "O"
+      },
+      {
+       "opp": "BUF",
+       "home": true,
+       "pf": 26,
+       "pa": 24,
+       "res": "W",
+       "ats": "W",
+       "ou": "O"
       }
      ],
      "away": [
-      {
-       "opp": "DET",
-       "home": false,
-       "pf": 15,
-       "pa": 19,
-       "res": "L",
-       "ats": "L",
-       "ou": "U"
-      },
       {
        "opp": "BUF",
        "home": true,
@@ -147,6 +162,15 @@
        "res": "W",
        "ats": "W",
        "ou": "O"
+      },
+      {
+       "opp": "CAR",
+       "home": true,
+       "pf": 30,
+       "pa": 17,
+       "res": "W",
+       "ats": "W",
+       "ou": "O"
       }
      ]
     },
@@ -172,20 +196,44 @@
     "away": true
    },
    "market": {
-    "home_line": null,
-    "total": null,
-    "ml_home": null,
-    "ml_away": null,
+    "home_line": -4.5,
+    "total": 36.5,
+    "ml_home": -226.0,
+    "ml_away": 187.0,
     "source": "nflverse consensus"
    },
    "model": {
     "home_pts": 22.6,
     "away_pts": 17.1,
     "margin": 5.5,
-    "total": 39.6,
-    "p_home": 0.66
+    "total": 39.7,
+    "p_home": 0.662
    },
-   "leans": {},
+   "leans": {
+    "spread": {
+     "side": "home",
+     "line": -4.5,
+     "edge": 1.02,
+     "p": 0.531,
+     "conf": "Pass"
+    },
+    "total": {
+     "side": "over",
+     "line": 36.5,
+     "edge": 3.24,
+     "p": 0.6,
+     "conf": "Low"
+    },
+    "ml": {
+     "side": "away",
+     "price": 187.0,
+     "p": 0.338,
+     "market_p": 0.334,
+     "diff": 0.003,
+     "ev": -0.03,
+     "conf": "Pass"
+    }
+   },
    "books": {},
    "value": [],
    "context": {
@@ -323,20 +371,44 @@
     "away": false
    },
    "market": {
-    "home_line": null,
-    "total": null,
-    "ml_home": null,
-    "ml_away": null,
+    "home_line": 16.5,
+    "total": 43.5,
+    "ml_home": 1080.0,
+    "ml_away": -2200.0,
     "source": "nflverse consensus"
    },
    "model": {
-    "home_pts": 16.5,
-    "away_pts": 26.1,
-    "margin": -9.6,
-    "total": 42.6,
-    "p_home": 0.234
+    "home_pts": 16.0,
+    "away_pts": 27.1,
+    "margin": -11.1,
+    "total": 43.2,
+    "p_home": 0.2
    },
-   "leans": {},
+   "leans": {
+    "spread": {
+     "side": "home",
+     "line": 16.5,
+     "edge": 5.39,
+     "p": 0.659,
+     "conf": "High"
+    },
+    "total": {
+     "side": "under",
+     "line": 43.5,
+     "edge": 0.35,
+     "p": 0.511,
+     "conf": "Pass"
+    },
+    "ml": {
+     "side": "home",
+     "price": 1080.0,
+     "p": 0.2,
+     "market_p": 0.081,
+     "diff": 0.119,
+     "ev": 1.361,
+     "conf": "High"
+    }
+   },
    "books": {},
    "value": [],
    "context": {
@@ -349,24 +421,15 @@
     "temp": null,
     "div_game": false,
     "net_epa": {
-     "home": -0.116,
+     "home": -0.139,
      "away": 0.095
     },
     "qb_epa": {
-     "home": -0.127,
+     "home": -0.126,
      "away": 0.033
     },
     "form": {
      "home": [
-      {
-       "opp": "NE",
-       "home": true,
-       "pf": 19,
-       "pa": 24,
-       "res": "L",
-       "ats": "W",
-       "ou": "O"
-      },
       {
        "opp": "DET",
        "home": true,
@@ -402,6 +465,15 @@
        "res": "L",
        "ats": "L",
        "ou": "U"
+      },
+      {
+       "opp": "DEN",
+       "home": false,
+       "pf": 10,
+       "pa": 41,
+       "res": "L",
+       "ats": "L",
+       "ou": "O"
       }
      ],
      "away": [
@@ -474,20 +546,44 @@
     "away": false
    },
    "market": {
-    "home_line": null,
-    "total": null,
-    "ml_home": null,
-    "ml_away": null,
+    "home_line": 3.0,
+    "total": 42.5,
+    "ml_home": 129.0,
+    "ml_away": -152.0,
     "source": "nflverse consensus"
    },
    "model": {
-    "home_pts": 22.2,
-    "away_pts": 21.8,
-    "margin": 0.4,
-    "total": 44.0,
-    "p_home": 0.511
+    "home_pts": 21.6,
+    "away_pts": 23.3,
+    "margin": -1.7,
+    "total": 44.9,
+    "p_home": 0.45
    },
-   "leans": {},
+   "leans": {
+    "spread": {
+     "side": "home",
+     "line": 3.0,
+     "edge": 1.34,
+     "p": 0.54,
+     "conf": "Pass"
+    },
+    "total": {
+     "side": "over",
+     "line": 42.5,
+     "edge": 2.41,
+     "p": 0.575,
+     "conf": "Low"
+    },
+    "ml": {
+     "side": "home",
+     "price": 129.0,
+     "p": 0.45,
+     "market_p": 0.42,
+     "diff": 0.03,
+     "ev": 0.03,
+     "conf": "Pass"
+    }
+   },
    "books": {},
    "value": [],
    "context": {
@@ -501,11 +597,11 @@
     "div_game": false,
     "net_epa": {
      "home": -0.078,
-     "away": 0.004
+     "away": 0.029
     },
     "qb_epa": {
      "home": -0.016,
-     "away": -0.015
+     "away": 0.008
     },
     "form": {
      "home": [
@@ -557,15 +653,6 @@
      ],
      "away": [
       {
-       "opp": "ARI",
-       "home": false,
-       "pf": 30,
-       "pa": 16,
-       "res": "W",
-       "ats": "W",
-       "ou": "O"
-      },
-      {
        "opp": "KC",
        "home": true,
        "pf": 28,
@@ -600,6 +687,15 @@
        "res": "L",
        "ats": "L",
        "ou": "U"
+      },
+      {
+       "opp": "MIA",
+       "home": true,
+       "pf": 41,
+       "pa": 10,
+       "res": "W",
+       "ats": "W",
+       "ou": "O"
       }
      ]
     },
@@ -625,20 +721,44 @@
     "away": false
    },
    "market": {
-    "home_line": null,
-    "total": null,
-    "ml_home": null,
-    "ml_away": null,
+    "home_line": 2.5,
+    "total": 44.5,
+    "ml_home": 125.0,
+    "ml_away": -147.0,
     "source": "nflverse consensus"
    },
    "model": {
-    "home_pts": 21.1,
-    "away_pts": 24.0,
-    "margin": -2.9,
-    "total": 45.1,
-    "p_home": 0.413
+    "home_pts": 21.0,
+    "away_pts": 23.6,
+    "margin": -2.5,
+    "total": 44.6,
+    "p_home": 0.424
    },
-   "leans": {},
+   "leans": {
+    "spread": {
+     "side": "away",
+     "line": -2.5,
+     "edge": 0.05,
+     "p": 0.501,
+     "conf": "Pass"
+    },
+    "total": {
+     "side": "over",
+     "line": 44.5,
+     "edge": 0.11,
+     "p": 0.503,
+     "conf": "Pass"
+    },
+    "ml": {
+     "side": "away",
+     "price": -147.0,
+     "p": 0.576,
+     "market_p": 0.572,
+     "diff": 0.004,
+     "ev": -0.031,
+     "conf": "Pass"
+    }
+   },
    "books": {},
    "value": [],
    "context": {
@@ -652,11 +772,11 @@
     "div_game": false,
     "net_epa": {
      "home": -0.041,
-     "away": 0.043
+     "away": 0.03
     },
     "qb_epa": {
      "home": -0.032,
-     "away": 0.043
+     "away": 0.042
     },
     "form": {
      "home": [
@@ -708,15 +828,6 @@
      ],
      "away": [
       {
-       "opp": "NYG",
-       "home": true,
-       "pf": 21,
-       "pa": 27,
-       "res": "L",
-       "ats": "L",
-       "ou": "O"
-      },
-      {
        "opp": "LAC",
        "home": false,
        "pf": 44,
@@ -751,6 +862,15 @@
        "res": "W",
        "ats": "L",
        "ou": "O"
+      },
+      {
+       "opp": "PIT",
+       "home": false,
+       "pf": 10,
+       "pa": 13,
+       "res": "L",
+       "ats": "L",
+       "ou": "U"
       }
      ]
     },
@@ -776,20 +896,44 @@
     "away": false
    },
    "market": {
-    "home_line": null,
-    "total": null,
-    "ml_home": null,
-    "ml_away": null,
+    "home_line": -3.0,
+    "total": 41.5,
+    "ml_home": -152.0,
+    "ml_away": 128.0,
     "source": "nflverse consensus"
    },
    "model": {
-    "home_pts": 22.0,
-    "away_pts": 20.1,
-    "margin": 1.8,
-    "total": 42.1,
-    "p_home": 0.555
+    "home_pts": 22.5,
+    "away_pts": 20.9,
+    "margin": 1.6,
+    "total": 43.5,
+    "p_home": 0.548
    },
-   "leans": {},
+   "leans": {
+    "spread": {
+     "side": "away",
+     "line": 3.0,
+     "edge": 1.4,
+     "p": 0.542,
+     "conf": "Pass"
+    },
+    "total": {
+     "side": "over",
+     "line": 41.5,
+     "edge": 1.97,
+     "p": 0.561,
+     "conf": "Pass"
+    },
+    "ml": {
+     "side": "away",
+     "price": 128.0,
+     "p": 0.452,
+     "market_p": 0.421,
+     "diff": 0.031,
+     "ev": 0.03,
+     "conf": "Low"
+    }
+   },
    "books": {},
    "value": [],
    "context": {
@@ -802,7 +946,7 @@
     "temp": null,
     "div_game": false,
     "net_epa": {
-     "home": -0.099,
+     "home": -0.102,
      "away": -0.128
     },
     "qb_epa": {
@@ -811,15 +955,6 @@
     },
     "form": {
      "home": [
-      {
-       "opp": "DAL",
-       "home": true,
-       "pf": 21,
-       "pa": 38,
-       "res": "L",
-       "ats": "L",
-       "ou": "O"
-      },
       {
        "opp": "WAS",
        "home": false,
@@ -854,6 +989,15 @@
        "pa": 38,
        "res": "W",
        "ats": "W",
+       "ou": "O"
+      },
+      {
+       "opp": "ARI",
+       "home": false,
+       "pf": 38,
+       "pa": 39,
+       "res": "L",
+       "ats": "L",
        "ou": "O"
       }
      ],
@@ -927,20 +1071,44 @@
     "away": false
    },
    "market": {
-    "home_line": null,
-    "total": null,
-    "ml_home": null,
-    "ml_away": null,
+    "home_line": 2.5,
+    "total": 47.5,
+    "ml_home": 121.0,
+    "ml_away": -143.0,
     "source": "nflverse consensus"
    },
    "model": {
     "home_pts": 23.0,
     "away_pts": 24.5,
-    "margin": -1.6,
+    "margin": -1.5,
     "total": 47.5,
-    "p_home": 0.453
+    "p_home": 0.454
    },
-   "leans": {},
+   "leans": {
+    "spread": {
+     "side": "home",
+     "line": 2.5,
+     "edge": 0.96,
+     "p": 0.529,
+     "conf": "Pass"
+    },
+    "total": {
+     "side": "under",
+     "line": 47.5,
+     "edge": 0.0,
+     "p": 0.5,
+     "conf": "Pass"
+    },
+    "ml": {
+     "side": "home",
+     "price": 121.0,
+     "p": 0.454,
+     "market_p": 0.435,
+     "diff": 0.019,
+     "ev": 0.003,
+     "conf": "Pass"
+    }
+   },
    "books": {},
    "value": [],
    "context": {
@@ -1078,20 +1246,44 @@
     "away": false
    },
    "market": {
-    "home_line": null,
-    "total": null,
-    "ml_home": null,
-    "ml_away": null,
+    "home_line": -5.5,
+    "total": 45.5,
+    "ml_home": -255.0,
+    "ml_away": 210.0,
     "source": "nflverse consensus"
    },
    "model": {
-    "home_pts": 25.4,
-    "away_pts": 19.4,
-    "margin": 6.0,
-    "total": 44.8,
-    "p_home": 0.675
+    "home_pts": 25.2,
+    "away_pts": 20.0,
+    "margin": 5.2,
+    "total": 45.2,
+    "p_home": 0.653
    },
-   "leans": {},
+   "leans": {
+    "spread": {
+     "side": "away",
+     "line": 5.5,
+     "edge": 0.29,
+     "p": 0.509,
+     "conf": "Pass"
+    },
+    "total": {
+     "side": "under",
+     "line": 45.5,
+     "edge": 0.31,
+     "p": 0.51,
+     "conf": "Pass"
+    },
+    "ml": {
+     "side": "away",
+     "price": 210.0,
+     "p": 0.347,
+     "market_p": 0.31,
+     "diff": 0.037,
+     "ev": 0.074,
+     "conf": "Low"
+    }
+   },
    "books": {},
    "value": [],
    "context": {
@@ -1104,24 +1296,15 @@
     "temp": null,
     "div_game": true,
     "net_epa": {
-     "home": 0.012,
+     "home": -0.008,
      "away": -0.059
     },
     "qb_epa": {
-     "home": -0.008,
+     "home": -0.007,
      "away": -0.105
     },
     "form": {
      "home": [
-      {
-       "opp": "GB",
-       "home": false,
-       "pf": 19,
-       "pa": 27,
-       "res": "L",
-       "ats": "L",
-       "ou": "U"
-      },
       {
        "opp": "DEN",
        "home": true,
@@ -1156,6 +1339,15 @@
        "pa": 20,
        "res": "W",
        "ats": "W",
+       "ou": "O"
+      },
+      {
+       "opp": "MIN",
+       "home": false,
+       "pf": 17,
+       "pa": 30,
+       "res": "L",
+       "ats": "L",
        "ou": "O"
       }
      ],
@@ -1229,20 +1421,44 @@
     "away": false
    },
    "market": {
-    "home_line": null,
-    "total": null,
-    "ml_home": null,
-    "ml_away": null,
+    "home_line": -2.5,
+    "total": 43.5,
+    "ml_home": -136.0,
+    "ml_away": 115.0,
     "source": "nflverse consensus"
    },
    "model": {
     "home_pts": 22.6,
-    "away_pts": 20.8,
+    "away_pts": 20.9,
     "margin": 1.7,
-    "total": 43.4,
-    "p_home": 0.552
+    "total": 43.5,
+    "p_home": 0.551
    },
-   "leans": {},
+   "leans": {
+    "spread": {
+     "side": "away",
+     "line": 2.5,
+     "edge": 0.81,
+     "p": 0.525,
+     "conf": "Pass"
+    },
+    "total": {
+     "side": "under",
+     "line": 43.5,
+     "edge": 0.02,
+     "p": 0.501,
+     "conf": "Pass"
+    },
+    "ml": {
+     "side": "away",
+     "price": 115.0,
+     "p": 0.449,
+     "market_p": 0.447,
+     "diff": 0.003,
+     "ev": -0.034,
+     "conf": "Pass"
+    }
+   },
    "books": {},
    "value": [],
    "context": {
@@ -1380,20 +1596,44 @@
     "away": false
    },
    "market": {
-    "home_line": null,
-    "total": null,
-    "ml_home": null,
-    "ml_away": null,
+    "home_line": -7.5,
+    "total": 54.5,
+    "ml_home": -432.0,
+    "ml_away": 338.0,
     "source": "nflverse consensus"
    },
    "model": {
-    "home_pts": 31.5,
+    "home_pts": 31.6,
     "away_pts": 19.9,
-    "margin": 11.5,
-    "total": 51.4,
-    "p_home": 0.809
+    "margin": 11.6,
+    "total": 51.5,
+    "p_home": 0.811
    },
-   "leans": {},
+   "leans": {
+    "spread": {
+     "side": "home",
+     "line": -7.5,
+     "edge": 4.14,
+     "p": 0.623,
+     "conf": "Medium"
+    },
+    "total": {
+     "side": "under",
+     "line": 54.5,
+     "edge": 3.03,
+     "p": 0.594,
+     "conf": "Low"
+    },
+    "ml": {
+     "side": "home",
+     "price": -432.0,
+     "p": 0.811,
+     "market_p": 0.781,
+     "diff": 0.031,
+     "ev": -0.001,
+     "conf": "Low"
+    }
+   },
    "books": {},
    "value": [],
    "context": {
@@ -1531,20 +1771,44 @@
     "away": false
    },
    "market": {
-    "home_line": null,
-    "total": null,
-    "ml_home": null,
-    "ml_away": null,
+    "home_line": -3.0,
+    "total": 43.5,
+    "ml_home": -156.0,
+    "ml_away": 132.0,
     "source": "nflverse consensus"
    },
    "model": {
-    "home_pts": 26.5,
-    "away_pts": 19.6,
+    "home_pts": 26.6,
+    "away_pts": 19.7,
     "margin": 6.9,
-    "total": 46.1,
-    "p_home": 0.7
+    "total": 46.3,
+    "p_home": 0.699
    },
-   "leans": {},
+   "leans": {
+    "spread": {
+     "side": "home",
+     "line": -3.0,
+     "edge": 3.88,
+     "p": 0.616,
+     "conf": "Medium"
+    },
+    "total": {
+     "side": "over",
+     "line": 43.5,
+     "edge": 2.76,
+     "p": 0.585,
+     "conf": "Low"
+    },
+    "ml": {
+     "side": "home",
+     "price": -156.0,
+     "p": 0.699,
+     "market_p": 0.586,
+     "diff": 0.113,
+     "ev": 0.147,
+     "conf": "High"
+    }
+   },
    "books": {},
    "value": [],
    "context": {
@@ -1682,10 +1946,10 @@
     "away": false
    },
    "market": {
-    "home_line": null,
-    "total": null,
-    "ml_home": null,
-    "ml_away": null,
+    "home_line": -5.5,
+    "total": 46.5,
+    "ml_home": -269.0,
+    "ml_away": 221.0,
     "source": "nflverse consensus"
    },
    "model": {
@@ -1693,9 +1957,33 @@
     "away_pts": 22.8,
     "margin": 3.4,
     "total": 49.0,
-    "p_home": 0.603
+    "p_home": 0.602
    },
-   "leans": {},
+   "leans": {
+    "spread": {
+     "side": "away",
+     "line": 5.5,
+     "edge": 2.08,
+     "p": 0.563,
+     "conf": "Low"
+    },
+    "total": {
+     "side": "over",
+     "line": 46.5,
+     "edge": 2.46,
+     "p": 0.576,
+     "conf": "Low"
+    },
+    "ml": {
+     "side": "away",
+     "price": 221.0,
+     "p": 0.398,
+     "market_p": 0.299,
+     "diff": 0.098,
+     "ev": 0.277,
+     "conf": "High"
+    }
+   },
    "books": {},
    "value": [],
    "context": {
@@ -1833,20 +2121,44 @@
     "away": false
    },
    "market": {
-    "home_line": null,
-    "total": null,
-    "ml_home": null,
-    "ml_away": null,
+    "home_line": -7.0,
+    "total": 40.5,
+    "ml_home": -346.0,
+    "ml_away": 278.0,
     "source": "nflverse consensus"
    },
    "model": {
-    "home_pts": 23.6,
-    "away_pts": 18.8,
-    "margin": 4.8,
+    "home_pts": 24.5,
+    "away_pts": 18.0,
+    "margin": 6.5,
     "total": 42.5,
-    "p_home": 0.642
+    "p_home": 0.69
    },
-   "leans": {},
+   "leans": {
+    "spread": {
+     "side": "away",
+     "line": 7.0,
+     "edge": 0.46,
+     "p": 0.514,
+     "conf": "Pass"
+    },
+    "total": {
+     "side": "over",
+     "line": 40.5,
+     "edge": 1.97,
+     "p": 0.561,
+     "conf": "Pass"
+    },
+    "ml": {
+     "side": "away",
+     "price": 278.0,
+     "p": 0.31,
+     "market_p": 0.254,
+     "diff": 0.056,
+     "ev": 0.172,
+     "conf": "Medium"
+    }
+   },
    "books": {},
    "value": [],
    "context": {
@@ -1859,24 +2171,15 @@
     "temp": null,
     "div_game": false,
     "net_epa": {
-     "home": 0.085,
+     "home": 0.112,
      "away": -0.01
     },
     "qb_epa": {
-     "home": -0.016,
+     "home": -0.007,
      "away": -0.027
     },
     "form": {
      "home": [
-      {
-       "opp": "KC",
-       "home": true,
-       "pf": 20,
-       "pa": 3,
-       "res": "W",
-       "ats": "W",
-       "ou": "U"
-      },
       {
        "opp": "CHI",
        "home": true,
@@ -1911,6 +2214,15 @@
        "pa": 20,
        "res": "L",
        "ats": "L",
+       "ou": "U"
+      },
+      {
+       "opp": "DAL",
+       "home": true,
+       "pf": 36,
+       "pa": 10,
+       "res": "W",
+       "ats": "W",
        "ou": "U"
       }
      ],
@@ -1984,20 +2296,44 @@
     "away": false
    },
    "market": {
-    "home_line": null,
-    "total": null,
-    "ml_home": null,
-    "ml_away": null,
+    "home_line": 2.5,
+    "total": 49.5,
+    "ml_home": 121.0,
+    "ml_away": -143.0,
     "source": "nflverse consensus"
    },
    "model": {
-    "home_pts": 22.4,
-    "away_pts": 24.9,
-    "margin": -2.4,
-    "total": 47.3,
-    "p_home": 0.428
+    "home_pts": 22.9,
+    "away_pts": 24.5,
+    "margin": -1.6,
+    "total": 47.4,
+    "p_home": 0.452
    },
-   "leans": {},
+   "leans": {
+    "spread": {
+     "side": "home",
+     "line": 2.5,
+     "edge": 0.89,
+     "p": 0.527,
+     "conf": "Pass"
+    },
+    "total": {
+     "side": "under",
+     "line": 49.5,
+     "edge": 2.13,
+     "p": 0.566,
+     "conf": "Low"
+    },
+    "ml": {
+     "side": "home",
+     "price": 121.0,
+     "p": 0.452,
+     "market_p": 0.435,
+     "diff": 0.017,
+     "ev": -0.002,
+     "conf": "Pass"
+    }
+   },
    "books": {},
    "value": [],
    "context": {
@@ -2011,7 +2347,7 @@
     "div_game": false,
     "net_epa": {
      "home": 0.024,
-     "away": 0.157
+     "away": 0.137
     },
     "qb_epa": {
      "home": 0.069,
@@ -2067,15 +2403,6 @@
      ],
      "away": [
       {
-       "opp": "BAL",
-       "home": true,
-       "pf": 36,
-       "pa": 10,
-       "res": "W",
-       "ats": "W",
-       "ou": "U"
-      },
-      {
        "opp": "MIN",
        "home": false,
        "pf": 23,
@@ -2110,6 +2437,15 @@
        "res": "W",
        "ats": "P",
        "ou": "U"
+      },
+      {
+       "opp": "NE",
+       "home": false,
+       "pf": 24,
+       "pa": 26,
+       "res": "L",
+       "ats": "L",
+       "ou": "O"
       }
      ]
     },
@@ -2135,20 +2471,44 @@
     "away": false
    },
    "market": {
-    "home_line": null,
-    "total": null,
-    "ml_home": null,
-    "ml_away": null,
+    "home_line": -6.5,
+    "total": 39.5,
+    "ml_home": -301.0,
+    "ml_away": 245.0,
     "source": "nflverse consensus"
    },
    "model": {
-    "home_pts": 24.6,
-    "away_pts": 19.4,
-    "margin": 5.1,
-    "total": 44.0,
-    "p_home": 0.651
+    "home_pts": 24.3,
+    "away_pts": 19.6,
+    "margin": 4.6,
+    "total": 43.9,
+    "p_home": 0.637
    },
-   "leans": {},
+   "leans": {
+    "spread": {
+     "side": "away",
+     "line": 6.5,
+     "edge": 1.87,
+     "p": 0.556,
+     "conf": "Low"
+    },
+    "total": {
+     "side": "over",
+     "line": 39.5,
+     "edge": 4.38,
+     "p": 0.634,
+     "conf": "Medium"
+    },
+    "ml": {
+     "side": "away",
+     "price": 245.0,
+     "p": 0.363,
+     "market_p": 0.279,
+     "diff": 0.084,
+     "ev": 0.252,
+     "conf": "High"
+    }
+   },
    "books": {},
    "value": [],
    "context": {
@@ -2162,11 +2522,11 @@
     "div_game": false,
     "net_epa": {
      "home": 0.09,
-     "away": 0.011
+     "away": 0.022
     },
     "qb_epa": {
      "home": 0.042,
-     "away": -0.036
+     "away": -0.01
     },
     "form": {
      "home": [
@@ -2218,15 +2578,6 @@
      ],
      "away": [
       {
-       "opp": "NO",
-       "home": false,
-       "pf": 16,
-       "pa": 10,
-       "res": "W",
-       "ats": "W",
-       "ou": "U"
-      },
-      {
        "opp": "CLE",
        "home": true,
        "pf": 27,
@@ -2258,6 +2609,15 @@
        "home": true,
        "pf": 27,
        "pa": 5,
+       "res": "W",
+       "ats": "W",
+       "ou": "U"
+      },
+      {
+       "opp": "HOU",
+       "home": true,
+       "pf": 13,
+       "pa": 10,
        "res": "W",
        "ats": "W",
        "ou": "U"
@@ -10482,8 +10842,8 @@
  "teams": [
   {
    "team": "KC",
-   "off_epa": 0.091,
-   "def_epa": -0.075,
+   "off_epa": 0.092,
+   "def_epa": -0.074,
    "net": 0.166,
    "pts_for": 23.4,
    "pts_against": 16.6,
@@ -10492,7 +10852,7 @@
   },
   {
    "team": "SF",
-   "off_epa": 0.157,
+   "off_epa": 0.158,
    "def_epa": -0.006,
    "net": 0.163,
    "pts_for": 29.1,
@@ -10501,29 +10861,39 @@
    "qb_epa": 0.137
   },
   {
-   "team": "BUF",
-   "off_epa": 0.087,
-   "def_epa": -0.069,
-   "net": 0.157,
-   "pts_for": 27.3,
-   "pts_against": 19.4,
-   "qb": "Josh Allen",
-   "qb_epa": 0.036
-  },
-  {
    "team": "LA",
    "off_epa": 0.045,
-   "def_epa": -0.095,
+   "def_epa": -0.094,
    "net": 0.139,
-   "pts_for": 23.7,
+   "pts_for": 23.8,
    "pts_against": 18.6,
    "qb": "Matthew Stafford",
    "qb_epa": 0.057
   },
   {
+   "team": "BUF",
+   "off_epa": 0.083,
+   "def_epa": -0.054,
+   "net": 0.137,
+   "pts_for": 26.8,
+   "pts_against": 20.1,
+   "qb": "Josh Allen",
+   "qb_epa": 0.036
+  },
+  {
+   "team": "SEA",
+   "off_epa": -0.0,
+   "def_epa": -0.112,
+   "net": 0.112,
+   "pts_for": 22.4,
+   "pts_against": 15.9,
+   "qb": "Sam Darnold",
+   "qb_epa": -0.007
+  },
+  {
    "team": "CHI",
-   "off_epa": 0.039,
-   "def_epa": -0.056,
+   "off_epa": 0.04,
+   "def_epa": -0.055,
    "net": 0.095,
    "pts_for": 27.5,
    "pts_against": 20.1,
@@ -10533,7 +10903,7 @@
   {
    "team": "DET",
    "off_epa": 0.093,
-   "def_epa": -0.0,
+   "def_epa": 0.0,
    "net": 0.093,
    "pts_for": 27.0,
    "pts_against": 22.0,
@@ -10542,33 +10912,13 @@
   },
   {
    "team": "JAX",
-   "off_epa": 0.04,
-   "def_epa": -0.05,
+   "off_epa": 0.041,
+   "def_epa": -0.049,
    "net": 0.09,
    "pts_for": 25.9,
    "pts_against": 20.4,
    "qb": "Trevor Lawrence",
    "qb_epa": 0.042
-  },
-  {
-   "team": "SEA",
-   "off_epa": -0.013,
-   "def_epa": -0.097,
-   "net": 0.085,
-   "pts_for": 21.6,
-   "pts_against": 17.3,
-   "qb": "Sam Darnold",
-   "qb_epa": -0.016
-  },
-  {
-   "team": "HOU",
-   "off_epa": 0.025,
-   "def_epa": -0.017,
-   "net": 0.043,
-   "pts_for": 24.9,
-   "pts_against": 22.1,
-   "qb": "C.J. Stroud",
-   "qb_epa": 0.043
   },
   {
    "team": "CIN",
@@ -10581,8 +10931,38 @@
    "qb_epa": 0.097
   },
   {
+   "team": "NE",
+   "off_epa": 0.041,
+   "def_epa": 0.008,
+   "net": 0.033,
+   "pts_for": 24.8,
+   "pts_against": 23.1,
+   "qb": "Tommy DeVito",
+   "qb_epa": -0.067
+  },
+  {
+   "team": "HOU",
+   "off_epa": 0.029,
+   "def_epa": -0.001,
+   "net": 0.03,
+   "pts_for": 23.6,
+   "pts_against": 21.2,
+   "qb": "C.J. Stroud",
+   "qb_epa": 0.042
+  },
+  {
+   "team": "DEN",
+   "off_epa": 0.003,
+   "def_epa": -0.026,
+   "net": 0.029,
+   "pts_for": 24.4,
+   "pts_against": 21.0,
+   "qb": "Bo Nix",
+   "qb_epa": 0.008
+  },
+  {
    "team": "GB",
-   "off_epa": 0.013,
+   "off_epa": 0.014,
    "def_epa": -0.01,
    "net": 0.024,
    "pts_for": 23.8,
@@ -10591,54 +10971,44 @@
    "qb_epa": 0.069
   },
   {
-   "team": "NE",
-   "off_epa": 0.029,
-   "def_epa": 0.011,
-   "net": 0.018,
-   "pts_for": 24.2,
-   "pts_against": 23.5,
-   "qb": "Tommy DeVito",
-   "qb_epa": -0.08
-  },
-  {
-   "team": "CAR",
-   "off_epa": 0.044,
-   "def_epa": 0.032,
-   "net": 0.012,
-   "pts_for": 25.5,
-   "pts_against": 25.5,
-   "qb": "Bryce Young",
-   "qb_epa": -0.008
-  },
-  {
    "team": "PIT",
-   "off_epa": -0.021,
-   "def_epa": -0.032,
-   "net": 0.011,
-   "pts_for": 22.4,
-   "pts_against": 19.6,
+   "off_epa": -0.004,
+   "def_epa": -0.027,
+   "net": 0.022,
+   "pts_for": 21.5,
+   "pts_against": 18.5,
    "qb": "Mason Rudolph",
-   "qb_epa": -0.036
+   "qb_epa": -0.01
   },
   {
-   "team": "DEN",
-   "off_epa": -0.024,
-   "def_epa": -0.027,
-   "net": 0.004,
-   "pts_for": 22.5,
-   "pts_against": 21.6,
-   "qb": "Bo Nix",
-   "qb_epa": -0.015
+   "team": "MIN",
+   "off_epa": -0.063,
+   "def_epa": -0.063,
+   "net": 0.0,
+   "pts_for": 19.9,
+   "pts_against": 17.0,
+   "qb": "Kirk Cousins",
+   "qb_epa": 0.028
   },
   {
    "team": "CLE",
-   "off_epa": -0.046,
+   "off_epa": -0.045,
    "def_epa": -0.044,
    "net": -0.001,
    "pts_for": 19.4,
    "pts_against": 19.9,
    "qb": "Shedeur Sanders",
    "qb_epa": -0.087
+  },
+  {
+   "team": "CAR",
+   "off_epa": 0.052,
+   "def_epa": 0.06,
+   "net": -0.008,
+   "pts_for": 25.1,
+   "pts_against": 26.4,
+   "qb": "Bryce Young",
+   "qb_epa": -0.007
   },
   {
    "team": "NYG",
@@ -10661,21 +11031,11 @@
    "qb_epa": -0.039
   },
   {
-   "team": "MIN",
-   "off_epa": -0.095,
-   "def_epa": -0.074,
-   "net": -0.021,
-   "pts_for": 18.9,
-   "pts_against": 17.1,
-   "qb": "Kirk Cousins",
-   "qb_epa": 0.013
-  },
-  {
    "team": "BAL",
-   "off_epa": -0.023,
+   "off_epa": -0.022,
    "def_epa": 0.015,
    "net": -0.037,
-   "pts_for": 21.4,
+   "pts_for": 21.5,
    "pts_against": 25.8,
    "qb": "Jacoby Brissett",
    "qb_epa": -0.045
@@ -10693,7 +11053,7 @@
   {
    "team": "NO",
    "off_epa": -0.049,
-   "def_epa": 0.01,
+   "def_epa": 0.011,
    "net": -0.059,
    "pts_for": 19.8,
    "pts_against": 23.9,
@@ -10703,7 +11063,7 @@
   {
    "team": "NYJ",
    "off_epa": -0.017,
-   "def_epa": 0.061,
+   "def_epa": 0.062,
    "net": -0.078,
    "pts_for": 20.3,
    "pts_against": 25.3,
@@ -10713,7 +11073,7 @@
   {
    "team": "ATL",
    "off_epa": -0.074,
-   "def_epa": 0.015,
+   "def_epa": 0.016,
    "net": -0.09,
    "pts_for": 19.5,
    "pts_against": 24.3,
@@ -10721,24 +11081,24 @@
    "qb_epa": -0.074
   },
   {
-   "team": "PHI",
-   "off_epa": -0.091,
-   "def_epa": 0.008,
-   "net": -0.099,
-   "pts_for": 19.5,
-   "pts_against": 23.5,
-   "qb": "Joe Milton III",
-   "qb_epa": -0.043
-  },
-  {
    "team": "LV",
-   "off_epa": -0.032,
+   "off_epa": -0.031,
    "def_epa": 0.069,
    "net": -0.1,
    "pts_for": 23.0,
    "pts_against": 27.4,
    "qb": "Fernando Mendoza",
    "qb_epa": -0.051
+  },
+  {
+   "team": "PHI",
+   "off_epa": -0.076,
+   "def_epa": 0.026,
+   "net": -0.102,
+   "pts_for": 21.2,
+   "pts_against": 25.6,
+   "qb": "Joe Milton III",
+   "qb_epa": -0.043
   },
   {
    "team": "TEN",
@@ -10751,24 +11111,24 @@
    "qb_epa": -0.065
   },
   {
-   "team": "MIA",
-   "off_epa": -0.093,
-   "def_epa": 0.023,
-   "net": -0.116,
-   "pts_for": 17.2,
-   "pts_against": 23.8,
-   "qb": "Kyle McCord",
-   "qb_epa": -0.127
-  },
-  {
    "team": "IND",
    "off_epa": -0.093,
    "def_epa": 0.035,
    "net": -0.128,
-   "pts_for": 20.7,
+   "pts_for": 20.8,
    "pts_against": 26.9,
    "qb": "Anthony Richardson",
    "qb_epa": -0.077
+  },
+  {
+   "team": "MIA",
+   "off_epa": -0.09,
+   "def_epa": 0.049,
+   "net": -0.139,
+   "pts_for": 16.7,
+   "pts_against": 25.7,
+   "qb": "Kyle McCord",
+   "qb_epa": -0.126
   },
   {
    "team": "LAC",
@@ -10784,26 +11144,26 @@
  "notes": [],
  "model": {
   "margin_coef": {
-   "home_field": 1.312,
-   "d_net_epa": 4.401,
-   "d_net_pts": 0.63,
-   "d_off_pass": -0.637,
-   "d_def_pass": 1.865,
-   "d_qb": 14.005,
-   "h_qb_change": -1.082,
+   "home_field": 1.351,
+   "d_net_epa": 4.252,
+   "d_net_pts": 0.637,
+   "d_off_pass": -0.837,
+   "d_def_pass": 1.658,
+   "d_qb": 13.987,
+   "h_qb_change": -1.016,
    "a_qb_change": 0.583,
-   "rest_diff": 0.31,
-   "div_game": -0.341
+   "rest_diff": 0.304,
+   "div_game": -0.387
   },
   "total_coef": {
-   "s_off_epa": 7.086,
-   "s_def_epa": 4.377,
-   "s_pts": 0.282,
-   "s_plays": 0.028,
-   "s_qb": 12.555,
-   "indoor": 0.047,
+   "s_off_epa": 6.78,
+   "s_def_epa": 4.49,
+   "s_pts": 0.284,
+   "s_plays": 0.021,
+   "s_qb": 12.495,
+   "indoor": 0.029,
    "wind_x": -0.324,
-   "cold": -0.124
+   "cold": -0.125
   },
   "margin_sd": 13.2
  }
