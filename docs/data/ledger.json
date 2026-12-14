@@ -14649,7 +14649,10 @@
    "season": 2026,
    "week": 14,
    "made_at": "2026-12-04T08:15:01.581029+00:00",
-   "result": "pending"
+   "result": "W",
+   "close_line": 16.5,
+   "clv": -0.5,
+   "units": 0.909
   },
   {
    "id": "2026_14_DEN_NYJ:model:spread",
@@ -14666,7 +14669,10 @@
    "season": 2026,
    "week": 14,
    "made_at": "2026-12-04T08:15:01.581029+00:00",
-   "result": "pending"
+   "result": "W",
+   "close_line": 3.0,
+   "clv": 0.0,
+   "units": 0.909
   },
   {
    "id": "2026_14_DEN_NYJ:value:total:under",
@@ -14683,7 +14689,10 @@
    "season": 2026,
    "week": 14,
    "made_at": "2026-12-04T08:15:01.581029+00:00",
-   "result": "pending"
+   "result": "L",
+   "close_line": 43.5,
+   "clv": -1.0,
+   "units": -1.0
   },
   {
    "id": "2026_14_IND_PHI:value:spread:home",
@@ -14700,7 +14709,10 @@
    "season": 2026,
    "week": 14,
    "made_at": "2026-12-04T08:15:01.581029+00:00",
-   "result": "pending"
+   "result": "L",
+   "close_line": -3.0,
+   "clv": 0.0,
+   "units": -1.0
   },
   {
    "id": "2026_14_LAC_LV:model:spread",
@@ -14717,7 +14729,10 @@
    "season": 2026,
    "week": 14,
    "made_at": "2026-12-04T08:15:01.581029+00:00",
-   "result": "pending"
+   "result": "L",
+   "close_line": -3.0,
+   "clv": -0.5,
+   "units": -1.0
   },
   {
    "id": "2026_14_NYG_SEA:value:spread:home",
@@ -14734,7 +14749,10 @@
    "season": 2026,
    "week": 14,
    "made_at": "2026-12-04T08:15:01.581029+00:00",
-   "result": "pending"
+   "result": "W",
+   "close_line": -9.5,
+   "clv": 2.5,
+   "units": 1.1
   },
   {
    "id": "2026_15_CHI_BUF:model:total",
@@ -14858,31 +14876,31 @@
  ],
  "summary": {
   "model": {
-   "w": 16,
-   "l": 28,
+   "w": 18,
+   "l": 29,
    "p": 1,
-   "units": -13.456,
-   "n": 45,
-   "avg_clv": 0.378,
-   "beat_close": 0.311
+   "units": -12.638,
+   "n": 48,
+   "avg_clv": 0.333,
+   "beat_close": 0.292
   },
   "model:spread": {
-   "w": 6,
-   "l": 14,
+   "w": 8,
+   "l": 15,
    "p": 0,
-   "units": -8.546,
-   "n": 20,
-   "avg_clv": 0.825,
-   "beat_close": 0.4
+   "units": -7.728,
+   "n": 23,
+   "avg_clv": 0.674,
+   "beat_close": 0.348
   },
   "all": {
-   "w": 335,
-   "l": 323,
+   "w": 338,
+   "l": 326,
    "p": 1,
-   "units": -11.903,
-   "n": 659,
-   "avg_clv": 0.289,
-   "beat_close": 0.45
+   "units": -11.985,
+   "n": 665,
+   "avg_clv": 0.271,
+   "beat_close": 0.424
   },
   "model:total": {
    "w": 10,
@@ -14912,13 +14930,13 @@
    "beat_close": null
   },
   "value": {
-   "w": 2,
-   "l": 13,
+   "w": 3,
+   "l": 15,
    "p": 0,
-   "units": -2.1,
-   "n": 15,
-   "avg_clv": 0.024,
-   "beat_close": 0.867
+   "units": -3.0,
+   "n": 18,
+   "avg_clv": 0.103,
+   "beat_close": 0.778
   },
   "value:ml": {
    "w": 2,
@@ -14928,6 +14946,24 @@
    "n": 15,
    "avg_clv": 0.024,
    "beat_close": 0.867
+  },
+  "value:total": {
+   "w": 0,
+   "l": 1,
+   "p": 0,
+   "units": -1.0,
+   "n": 1,
+   "avg_clv": -1.0,
+   "beat_close": 0.0
+  },
+  "value:spread": {
+   "w": 1,
+   "l": 1,
+   "p": 0,
+   "units": 0.1,
+   "n": 2,
+   "avg_clv": 1.25,
+   "beat_close": 0.5
   }
  }
 }
