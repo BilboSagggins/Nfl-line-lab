@@ -14769,7 +14769,10 @@
    "season": 2026,
    "week": 15,
    "made_at": "2026-12-11T06:24:39.971014+00:00",
-   "result": "pending"
+   "result": "L",
+   "close_line": 56.5,
+   "clv": -4.5,
+   "units": -1.0
   },
   {
    "id": "2026_15_BAL_PIT:model:spread",
@@ -14888,7 +14891,10 @@
    "season": 2026,
    "week": 15,
    "made_at": "2026-12-17T18:13:01.425858+00:00",
-   "result": "pending"
+   "result": "L",
+   "close_line": 521.0,
+   "clv": 0.016,
+   "units": -1.0
   },
   {
    "id": "2026_15_BAL_PIT:model:total",
@@ -15212,7 +15218,9 @@
    "season": 2026,
    "week": 15,
    "made_at": "2026-12-17T18:13:01.425858+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 22.0,
+   "units": -1.0
   },
   {
    "id": "2026_15_NYJ_ARI:prop:kedon slovis:rush_yds",
@@ -15250,7 +15258,9 @@
    "season": 2026,
    "week": 15,
    "made_at": "2026-12-17T18:13:01.425858+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 3.0,
+   "units": -1.0
   },
   {
    "id": "2026_15_IND_TEN:prop:anthony richardson:rush_yds",
@@ -15288,7 +15298,9 @@
    "season": 2026,
    "week": 15,
    "made_at": "2026-12-17T18:13:01.425858+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 6.0,
+   "units": -1.0
   },
   {
    "id": "2026_15_CIN_CAR:prop:andrei iosivas:rec_yds",
@@ -15326,7 +15338,9 @@
    "season": 2026,
    "week": 15,
    "made_at": "2026-12-17T18:13:01.425858+00:00",
-   "result": "pending"
+   "result": "W",
+   "actual": -1.0,
+   "units": 0.952
   },
   {
    "id": "2026_15_ATL_WAS:prop:jayden daniels:pass_yds",
@@ -15383,7 +15397,9 @@
    "season": 2026,
    "week": 15,
    "made_at": "2026-12-17T18:13:01.425858+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 19.0,
+   "units": -1.0
   },
   {
    "id": "2026_15_CLE_NYG:prop:shedeur sanders:rush_yds",
@@ -15440,7 +15456,9 @@
    "season": 2026,
    "week": 15,
    "made_at": "2026-12-17T18:13:01.425858+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 0.0,
+   "units": -1.0
   },
   {
    "id": "2026_15_DAL_LA:prop:tyler higbee:receptions",
@@ -15497,7 +15515,9 @@
    "season": 2026,
    "week": 15,
    "made_at": "2026-12-17T18:13:01.425858+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 6.0,
+   "units": -1.0
   },
   {
    "id": "2026_15_IND_TEN:prop:xavier restrepo:receptions",
@@ -15573,7 +15593,9 @@
    "season": 2026,
    "week": 15,
    "made_at": "2026-12-17T18:13:01.425858+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 4.0,
+   "units": -1.0
   },
   {
    "id": "2026_15_MIA_GB:prop:jonnu smith:receptions",
@@ -15763,7 +15785,9 @@
    "season": 2026,
    "week": 15,
    "made_at": "2026-12-17T18:13:01.425858+00:00",
-   "result": "pending"
+   "result": "W",
+   "actual": 22.0,
+   "units": 0.877
   },
   {
    "id": "2026_15_JAX_HOU:prop:quinn ewers:rush_yds",
@@ -15858,7 +15882,9 @@
    "season": 2026,
    "week": 15,
    "made_at": "2026-12-17T18:13:01.425858+00:00",
-   "result": "pending"
+   "result": "W",
+   "actual": 13.0,
+   "units": 0.926
   },
   {
    "id": "2026_15_CHI_BUF:prop:james cook:rec_yds",
@@ -15877,7 +15903,9 @@
    "season": 2026,
    "week": 15,
    "made_at": "2026-12-17T18:13:01.425858+00:00",
-   "result": "pending"
+   "result": "W",
+   "actual": 0.0,
+   "units": 0.943
   },
   {
    "id": "2026_15_CIN_CAR:prop:tee higgins:rec_yds",
@@ -16067,7 +16095,9 @@
    "season": 2026,
    "week": 15,
    "made_at": "2026-12-17T18:13:01.425858+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 4.0,
+   "units": -1.0
   },
   {
    "id": "2026_15_DET_MIN:prop:jordan mason:rec_yds",
@@ -16219,7 +16249,9 @@
    "season": 2026,
    "week": 15,
    "made_at": "2026-12-17T18:13:01.425858+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 34.0,
+   "units": -1.0
   },
   {
    "id": "2026_15_NYJ_ARI:prop:trey mcbride:receptions",
@@ -16314,7 +16346,9 @@
    "season": 2026,
    "week": 15,
    "made_at": "2026-12-17T18:13:01.425858+00:00",
-   "result": "pending"
+   "result": "W",
+   "actual": 49.0,
+   "units": 0.901
   },
   {
    "id": "2026_15_CLE_NYG:prop:shedeur sanders:pass_yds",
@@ -16409,7 +16443,9 @@
    "season": 2026,
    "week": 15,
    "made_at": "2026-12-17T18:13:01.425858+00:00",
-   "result": "pending"
+   "result": "W",
+   "actual": 33.0,
+   "units": 0.901
   },
   {
    "id": "2026_15_BAL_PIT:prop:derrick henry:rec_yds",
@@ -16580,7 +16616,9 @@
    "season": 2026,
    "week": 15,
    "made_at": "2026-12-17T18:13:01.425858+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 92.0,
+   "units": -1.0
   },
   {
    "id": "2026_15_IND_TEN:prop:anthony gould:receptions",
@@ -16656,7 +16694,9 @@
    "season": 2026,
    "week": 15,
    "made_at": "2026-12-17T18:13:01.425858+00:00",
-   "result": "pending"
+   "result": "W",
+   "actual": 48.0,
+   "units": 0.917
   },
   {
    "id": "2026_15_CHI_BUF:prop:kyle monangai:rec_yds",
@@ -16675,7 +16715,9 @@
    "season": 2026,
    "week": 15,
    "made_at": "2026-12-17T18:13:01.425858+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 17.0,
+   "units": -1.0
   },
   {
    "id": "2026_15_BAL_PIT:prop:zay flowers:rec_yds",
@@ -16998,7 +17040,9 @@
    "season": 2026,
    "week": 15,
    "made_at": "2026-12-17T18:13:01.425858+00:00",
-   "result": "pending"
+   "result": "W",
+   "actual": 4.0,
+   "units": 0.952
   },
   {
    "id": "2026_15_SEA_PHI:prop:dallas goedert:rec_yds",
@@ -17188,7 +17232,9 @@
    "season": 2026,
    "week": 15,
    "made_at": "2026-12-17T18:13:01.425858+00:00",
-   "result": "pending"
+   "result": "L",
+   "actual": 47.0,
+   "units": -1.0
   },
   {
    "id": "2026_15_JAX_HOU:prop:bhayshul tuten:rush_yds",
@@ -17245,7 +17291,9 @@
    "season": 2026,
    "week": 15,
    "made_at": "2026-12-17T18:13:01.425858+00:00",
-   "result": "pending"
+   "result": "W",
+   "actual": 60.0,
+   "units": 0.885
   },
   {
    "id": "2026_15_BAL_PIT:prop:germie bernard:rec_yds",
@@ -17378,18 +17426,20 @@
    "season": 2026,
    "week": 15,
    "made_at": "2026-12-17T18:13:01.425858+00:00",
-   "result": "pending"
+   "result": "W",
+   "actual": 3.0,
+   "units": 0.719
   }
  ],
  "summary": {
   "model": {
    "w": 18,
-   "l": 29,
+   "l": 30,
    "p": 1,
-   "units": -12.638,
-   "n": 48,
-   "avg_clv": 0.333,
-   "beat_close": 0.292
+   "units": -13.638,
+   "n": 49,
+   "avg_clv": 0.235,
+   "beat_close": 0.286
   },
   "model:spread": {
    "w": 8,
@@ -17401,58 +17451,58 @@
    "beat_close": 0.348
   },
   "all": {
-   "w": 338,
-   "l": 326,
+   "w": 348,
+   "l": 340,
    "p": 1,
-   "units": -11.985,
-   "n": 665,
-   "avg_clv": 0.271,
-   "beat_close": 0.424
+   "units": -17.012,
+   "n": 689,
+   "avg_clv": 0.197,
+   "beat_close": 0.426
   },
   "model:total": {
    "w": 10,
-   "l": 14,
+   "l": 15,
    "p": 1,
-   "units": -4.91,
-   "n": 25,
-   "avg_clv": 0.02,
-   "beat_close": 0.24
+   "units": -5.91,
+   "n": 26,
+   "avg_clv": -0.154,
+   "beat_close": 0.231
   },
   "prop": {
-   "w": 317,
-   "l": 282,
+   "w": 327,
+   "l": 294,
    "p": 0,
-   "units": 3.653,
-   "n": 599,
+   "units": 0.626,
+   "n": 621,
    "avg_clv": null,
    "beat_close": null
   },
   "prop:prop": {
-   "w": 317,
-   "l": 282,
+   "w": 327,
+   "l": 294,
    "p": 0,
-   "units": 3.653,
-   "n": 599,
+   "units": 0.626,
+   "n": 621,
    "avg_clv": null,
    "beat_close": null
   },
   "value": {
    "w": 3,
-   "l": 15,
+   "l": 16,
    "p": 0,
-   "units": -3.0,
-   "n": 18,
-   "avg_clv": 0.103,
-   "beat_close": 0.778
+   "units": -4.0,
+   "n": 19,
+   "avg_clv": 0.098,
+   "beat_close": 0.789
   },
   "value:ml": {
    "w": 2,
-   "l": 13,
+   "l": 14,
    "p": 0,
-   "units": -2.1,
-   "n": 15,
-   "avg_clv": 0.024,
-   "beat_close": 0.867
+   "units": -3.1,
+   "n": 16,
+   "avg_clv": 0.023,
+   "beat_close": 0.875
   },
   "value:total": {
    "w": 0,
